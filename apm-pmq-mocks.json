@@ -1,1 +1,668 @@
-{"1": [{"i": "5f52e75c9ce0", "t": "Project Management Fundamentals", "q": "During an induction session, a sponsor asks new team members to distinguish undertakings that qualify as projects from routine operational work. She wants them to name the defining attributes set out in APM guidance. Which TWO characteristics are essential to defining a piece of work as a project?", "o": ["Continuous improvement", "Temporary nature", "Ongoing operational support", "Repetitive execution", "Uniqueness of deliverables"], "a": [1, 4], "w": "Projects are temporary and unique endeavours.", "m": 1, "n": {"0": "Continuous improvement is BAU characteristic.", "3": "Repetition contradicts uniqueness.", "2": "Operational support is BAU."}}, {"i": "dd6ec70754d2", "t": "Life Cycles", "q": "A sponsor is selecting a life-cycle approach for an initiative whose success will depend on how the delivered capability performs once it is in everyday use, not merely on completing the outputs. Which TWO situations justify adopting an extended life cycle?", "o": ["No stakeholder involvement", "Immediate project closure required", "Need to track outcomes", "Benefits realised over time", "Fixed outputs only"], "a": [2, 3], "w": "Extended life cycles suit projects where benefits emerge over time.", "m": 1, "n": {"1": "This contradicts extension.", "4": "Outputs alone do not justify extension.", "0": "Stakeholders remain important."}}, {"i": "47ef126828ce", "t": "Project Management Fundamentals", "q": "A house-building firm operates an estate where crews put up identical units, each to the same standardised design, method and sequence, week after week. Although every individual unit has its own start and finish, the work itself varies little from one to the next. How should this work most appropriately be classified?", "o": ["BAU only if there are no external stakeholders", "A project because each house produces a distinct output", "A project because each house has a defined completion date", "A hybrid of project and BAU due to repetition", "BAU because the work lacks uniqueness despite being temporary per unit"], "a": [4], "w": "Repetitive work with minimal variation is BAU, even if outputs are discrete.", "n": {"2": "Temporariness alone is insufficient.", "1": "Outputs alone do not define projects.", "3": "Classification depends on characteristics, not blending.", "0": "Stakeholders do not determine classification."}}, {"i": "5ae034bd9fe2", "t": "Governance Arrangements", "q": "A newly formed governance board wants its decision-making to be consistent and defensible, so that similar requests are handled the same way each time rather than case by case. The sponsor asks what the framework must set out. Which TWO elements should a governance decision framework normally clarify?", "o": ["Authority required for different decision types", "Personal preferences of the loudest stakeholder", "Exact technical method for every task", "The removal of all escalation routes", "Criteria for comparing options"], "a": [0, 4], "w": "Decision frameworks define criteria and authority so decisions are consistent and controlled.", "m": 1}, {"i": "77c8b659ff3a", "t": "Planning", "q": "A project manager has been building a schedule while taking no account of the float on various activities as he plans and sequences the work. An assurance reviewer cautions that this oversight carries consequences. Which TWO risks are associated with ignoring float in scheduling decisions?", "o": ["Improved flexibility", "Reduced project complexity", "Unexpected delays affecting the critical path", "Misallocation of resources", "Shortened timelines"], "a": [2, 3], "w": "Ignoring float can lead to resource misallocation and delays impacting critical activities.", "m": 1}, {"i": "f38c6fe3ed69", "t": "Governance Arrangements", "q": "Following an incident where a serious problem was raised too late and to the wrong manager, a sponsor wants to make escalation more disciplined on future projects. She asks which measures would achieve this. Which TWO actions would strengthen escalation discipline in a project?", "o": ["Encourage informal escalation to any senior manager", "Clarify who has authority to approve exceptions", "Define tolerance thresholds at the start", "Remove the project manager from decision-making", "Delay reporting until a problem is irreversible"], "a": [1, 2], "w": "Clear tolerances and approval authority make escalation controlled and timely.", "m": 1}, {"i": "b7ebd015279f", "t": "Planning", "q": "A sponsor has asked the project manager to bring the planned completion date forward and is pressing for the most effective scheduling response. The manager is deciding where to direct compression effort within the network. Which action would most effectively reduce the overall project duration?", "o": ["Increasing the schedule contingency allowance", "Adding extra float into the schedule", "Extending the durations of critical activities", "Reducing the duration of critical activities", "Shortening the duration of non-critical activities"], "a": [3], "w": "Only reducing critical path durations directly shortens the overall project timeline."}, {"i": "ec2d07f00b7f", "t": "Governance Arrangements", "q": "A project governance board requests assurance reports from an independent reviewer. What is the main purpose of this oversight activity?", "o": ["To take over the project manager's delivery responsibilities", "To approve each operational decision made during delivery", "To provide confidence that the project is controlled and aligned", "To transfer accountability from the sponsor to the reviewer", "To remove the need for any further stakeholder consultation"], "a": [2], "w": "Assurance gives governance bodies confidence that delivery, risks and controls remain appropriate."}, {"i": "cae6115a71b0", "t": "Planning", "q": "When monitoring progress, a project manager reviews only the activities on the critical path and pays no attention to those carrying small amounts of float. A colleague warns him that this narrow focus is hazardous. What risk does concentrating solely on the critical path create?", "o": ["The project will finish early", "The schedule will become inaccurate", "Critical activities may be delayed", "Non-critical activities may become critical without detection", "Resources will be over-allocated"], "a": [3], "w": "Ignoring near-critical activities risks them becoming critical due to unmonitored delays."}, {"i": "0c746581ee4a", "t": "Planning", "q": "A delay occurs on a critical activity, but the project completion date does not change. What is the most plausible explanation?", "o": ["Dependencies were removed", "The activity was incorrectly identified as critical", "Float was available on the critical path", "The delay was negligible", "Additional resources were added to compensate"], "a": [1], "w": "Critical activities have zero float; if a delay does not affect completion, it was not truly critical."}, {"i": "65c7bac1f295", "t": "Governance Arrangements", "q": "A project manager escalates a supplier dispute to the sponsor because it threatens delivery tolerances. The sponsor criticises the escalation as unnecessary detail. What is the best assessment?", "o": ["The sponsor is correct because supplier issues are never governance matters", "The team should resolve all supplier issues without escalation", "The project manager acted appropriately because tolerances were threatened", "The dispute should only be reported after project closure", "Escalation should be avoided unless costs have already been incurred"], "a": [2], "w": "Issues threatening tolerances should be escalated so governance roles can make or support required decisions."}, {"i": "2bcaf93bfeb2", "t": "Life Cycles", "q": "A programme board is deciding whether to adopt an extended life cycle for an initiative whose value will only become apparent once the delivered capability is in use. The sponsor wants to understand what advantages the extension brings. Which TWO benefits are most associated with using an extended life cycle?", "o": ["Elimination of feedback", "Verification of outcomes", "Improved value realisation", "Fixed scope definition", "Reduced governance"], "a": [1, 2], "w": "Extended life cycles ensure outcomes and value are realised.", "m": 1, "n": {"4": "Governance is still required.", "0": "Feedback remains important.", "3": "Scope is not the focus."}}, {"i": "1f2b43e6357b", "t": "Life Cycles", "q": "A project has delivered its outputs and the team is keen to close down immediately without continuing into an extended life cycle. The assurance reviewer warns the sponsor about what could be lost by stopping at handover. Which TWO risks arise if an extended life cycle is not used?", "o": ["Improved predictability", "Unrealised benefits", "Lack of outcome verification", "Reduced stakeholder engagement", "Faster closure"], "a": [1, 2], "w": "Without extension, benefits may not be realised or verified.", "m": 1, "n": {"0": "Predictability is not improved.", "3": "Engagement may still occur.", "4": "Closure speed is not the main issue."}}, {"i": "606818d78442", "t": "Planning", "q": "A project manager is reviewing a schedule and wants to anticipate which type of change would shift the critical path and thereby alter the overall duration. She is weighing several possible adjustments to different activities. Which change is most likely to alter the critical path?", "o": ["Adding resources to a non-critical task", "Improving communication between stakeholders", "Reordering independent tasks", "Increasing the duration of a critical activity", "Reducing the duration of a non-critical activity with float"], "a": [3], "w": "Changes to critical activities directly affect the critical path and overall duration."}, {"i": "d3e3057f0a40", "t": "Project Management Fundamentals", "q": "A finance director is reviewing several strands of work across the organisation to decide which should be governed as a project. She wants the one that is genuinely temporary, unique and produces a defined change rather than sustaining existing operations. Which of the following most clearly represents a project?", "o": ["Implementing a new enterprise resource planning system", "Updating employee records in HR systems", "Continuous system maintenance and patching", "Processing daily customer orders", "Monthly financial reporting using standard templates"], "a": [0], "w": "ERP implementation is unique and temporary, aligning with project definition.", "n": {"4": "Routine reporting is BAU.", "2": "Maintenance is BAU.", "3": "Order processing is BAU.", "1": "Record updates are BAU."}}, {"i": "a12b28d8bcbd", "t": "Governance Arrangements", "q": "A newly appointed project manager is clarifying with the sponsor when matters should be raised to the governance board rather than handled within the team. He wants to recognise the circumstances that ought to prompt escalation. Which TWO situations should normally trigger escalation within project governance?", "o": ["A routine task completed by the team", "A planned meeting taking place as scheduled", "A forecast breach of agreed tolerance", "A decision needed beyond the project manager's delegated authority", "A minor update to a team checklist"], "a": [2, 3], "w": "Escalation is appropriate when tolerances are threatened or decisions exceed delegated authority.", "m": 1}, {"i": "9768ca0d388d", "t": "Planning", "q": "An assessor asks a project manager to explain precisely what makes an activity 'critical' within a network diagram. The manager must set out its true defining attributes rather than a loose impression of importance. Which TWO characteristics define a critical activity?", "o": ["Highest cost", "Longest duration", "Requires specialist resources", "Direct impact on project completion", "Zero float"], "a": [3, 4], "w": "Critical activities have zero float and directly influence completion.", "m": 1}, {"i": "cc009d08772f", "t": "Project Management Fundamentals", "q": "A digital transformation initiative is described as ‘ongoing, evolving, and continuously improving processes’. Why is this description problematic when defining it as a project?", "o": ["It ignores the need for ongoing stakeholder engagement", "It suggests a complete absence of governance arrangements", "It provides no clarity on the defined project outputs", "It conflicts with the temporary nature required for projects", "It overstates the importance of long-term outcomes"], "a": [3], "w": "Projects are temporary; ongoing evolution suggests BAU or programme activity.", "n": {"2": "Outputs are not the main issue.", "1": "Governance is not implied.", "0": "Stakeholders are not the defining issue.", "4": "Outcomes are still relevant."}}, {"i": "c22c96f3815c", "t": "Planning", "q": "A project manager is examining a network diagram and needs to work out which activities lie on the critical path by applying the correct defining test. She wants to reason from the underlying rule rather than a general impression. Which situation most accurately indicates that an activity is on the critical path?", "o": ["It is the most complex task", "It requires the most resources", "It is the first activity in the schedule", "It has the longest duration in the project", "It has zero float and directly impacts project completion"], "a": [4], "w": "Critical path activities have zero float and directly affect project duration."}, {"i": "a905aaa807e6", "t": "Project Management Fundamentals", "q": "A programme manager claims a long-running internal reporting initiative is a project because it required initial funding approval and produced a new dashboard. The team now continuously updates reports and adds minor features every month. Which judgement best aligns with the APM definition of a project?", "o": ["It is a project because it involves stakeholders and delivers organisational value", "It remains a project because it produces outputs that can be enhanced over time", "It is no longer a project because the work has transitioned into ongoing operational activity", "It is a project only if the dashboard continues to evolve in response to stakeholder feedback", "It remains a project because it originally had a defined start and funding approval"], "a": [2], "w": "Once work becomes continuous and repetitive, it shifts from temporary endeavour to BAU, even if it originated as a project.", "n": {"1": "Ongoing enhancement does not maintain project status; repetition indicates BAU.", "3": "Evolution alone does not define a project; temporariness is key.", "4": "Historical characteristics do not define current classification.", "0": "Value delivery alone does not distinguish projects from BAU."}}], "2": [{"i": "e29465b5a646", "t": "Planning", "q": "A project manager is briefing an apprentice on how float behaves within a schedule. She wants the apprentice to retain only the statements that are accurate and to set aside the misconceptions. Which TWO statements about float are correct?", "o": ["Float exists only on critical activities", "Float allows flexibility in scheduling", "Float is fixed throughout the project", "Float eliminates uncertainty", "Float can absorb delays without affecting completion"], "a": [1, 4], "w": "Float provides flexibility and can absorb delays without affecting completion.", "m": 1}, {"i": "15ed9643a22a", "t": "Governance Arrangements", "q": "A delivery team proposes three options to recover schedule slippage. The project board chooses the cheapest option without considering risk or benefit impact. What has most clearly failed?", "o": ["Team motivation", "Procurement strategy", "Decision quality within governance", "Technical configuration control", "Resource planning"], "a": [2], "w": "Governance decisions should consider balanced criteria, not cost alone."}, {"i": "bac386b31840", "t": "Governance Arrangements", "q": "A sponsor wants to assure herself that the governance board is genuinely providing oversight rather than merely receiving reports. She is looking for the signs that oversight is working effectively across the project. Which TWO features indicate effective project governance oversight?", "o": ["Avoiding escalation to preserve delivery speed", "Delegating sponsor accountability to the project team", "Regular review of alignment with business objectives", "Approval of every minor team-level decision", "Monitoring whether tolerances remain under control"], "a": [2, 4], "w": "Effective oversight checks strategic alignment and whether the project remains within agreed controls.", "m": 1}, {"i": "08285ab87abf", "t": "Project Management Fundamentals", "q": "A project team is tasked with implementing a process used successfully in another division with minimal changes. Which factor most challenges whether this work should be considered a project?", "o": ["The existence of predefined deliverables", "The need for formal governance approval", "The requirement to deliver within a set timeframe", "The presence of stakeholders across divisions", "The lack of uniqueness in the work being performed"], "a": [4], "w": "Projects require uniqueness; replicating standard processes reduces this characteristic.", "n": {"0": "Deliverables exist in both projects and BAU.", "3": "Stakeholders are present in both contexts.", "1": "Governance exists beyond projects.", "2": "Time constraints alone do not define a project."}}, {"i": "28565d5799c5", "t": "Planning", "q": "Midway through delivery, a project manager wants to anticipate which developments could cause the critical path to shift to a different sequence of activities. He is considering several things that might happen across the network. Which TWO scenarios could cause a change in the critical path?", "o": ["Adding contingency to the schedule", "Reducing float on non-critical tasks", "Improving team communication", "Increasing duration of critical activities", "Delays in near-critical activities"], "a": [3, 4], "w": "Changes to critical or near-critical activities can shift the critical path.", "m": 1}, {"i": "f6b77579ce4c", "t": "Planning", "q": "During a schedule review, the project manager notices that one activity in the network has been calculated with negative float. She needs to interpret correctly what this value is telling her about the project's position. What does negative float on this activity indicate?", "o": ["The activity has no dependencies", "The activity is ahead of schedule", "The critical path has been shortened", "The activity is delaying the project completion", "The project is ahead of plan"], "a": [3], "w": "Negative float indicates that the schedule is behind and the activity is impacting completion."}, {"i": "edb5e378b6a2", "t": "Governance Arrangements", "q": "An assurance reviewer has found that a portfolio's governance oversight is applied only intermittently and superficially. She is preparing to explain to the sponsor the dangers this creates for projects running beneath it. Which TWO risks are created by weak governance oversight?", "o": ["Reduced need for assurance", "Late identification of major issues", "Strategic drift from business objectives", "Clearer escalation thresholds", "Improved decision consistency"], "a": [1, 2], "w": "Weak oversight can allow projects to drift and issues to surface too late.", "m": 1}, {"i": "a85675cc0b2a", "t": "Project Management Fundamentals", "q": "A manager describes a project as ‘any work that has a start and end date’. What is the most accurate critique of this statement?", "o": ["It ignores the need to engage and involve stakeholders", "It overlooks the governance structures that all projects require", "It overemphasises delivering outputs rather than achieving useful outcomes", "It incorrectly assumes that all BAU work is continuous", "It fails to recognise that temporary work must also be unique"], "a": [4], "w": "Temporariness alone is insufficient; projects must also be unique.", "n": {"0": "Stakeholders are not the defining factor.", "1": "Governance is not part of the core definition.", "3": "The key omission is uniqueness.", "2": "Outputs vs outcomes is not the central issue."}}, {"i": "3f2cc8a5e429", "t": "Planning", "q": "On a delivery schedule, an activity that lies on the critical path is finished ahead of its planned finish date, and no other constraints currently limit the work that follows. The project manager is assessing what this means for the timeline. What is the most likely impact?", "o": ["Other dependent activities will be delayed as a result", "Float will increase evenly across all of the remaining activities", "The critical path through the network will be eliminated", "The project will automatically finish ahead of its deadline", "The project end date may improve if no other constraints exist"], "a": [4], "w": "Early completion of critical activities can reduce overall duration if no other constraints limit progress."}, {"i": "db4c2f02b1ad", "t": "Project Management Fundamentals", "q": "During project initiation, a sponsor emphasises that success will be measured by improved customer satisfaction rather than system deployment. What is this primarily highlighting?", "o": ["Outputs should be deprioritised in favour of deliverables", "Customer satisfaction is an operational metric only", "Outputs and outcomes are interchangeable in project success", "Outcomes are more significant than outputs in defining value", "Projects should not focus on technical deliverables"], "a": [3], "w": "Outcomes represent benefits and value, whereas outputs are deliverables.", "n": {"0": "Outputs remain necessary.", "4": "Technical deliverables are still required.", "1": "Customer satisfaction can be a project outcome.", "2": "They are distinct concepts."}}, {"i": "cecb1958644e", "t": "Planning", "q": "A review of a project's plan finds that its milestones have been described vaguely, with no clear criteria for when each is reached. The sponsor asks what problems such loosely defined milestones are likely to cause. Which TWO risks arise from poorly defined milestones?", "o": ["Faster reporting cycles", "Improved stakeholder clarity", "Misaligned decision points", "Reduced project complexity", "Ambiguous progress measurement"], "a": [2, 4], "w": "Poor definition leads to unclear progress and ineffective decision-making.", "m": 1}, {"i": "c26528c014c0", "t": "Governance Arrangements", "q": "A governance group approves a project but does not define decision rights, tolerance limits or escalation thresholds. What is the most likely consequence?", "o": ["The project will need less reporting", "Stakeholder engagement will automatically improve", "The project manager will have clearer autonomy", "Decisions will become inconsistent and accountability unclear", "The project board will be unnecessary"], "a": [3], "w": "Without decision rights and escalation thresholds, governance becomes inconsistent and accountability weakens."}, {"i": "2dfbfd2d95e7", "t": "Governance Arrangements", "q": "On a business-change project, the individual who represents the end users has been left out of governance decisions that set the priorities for accepting deliverables. The project manager is concerned about the consequences of this omission. What is the most likely risk that results?", "o": ["The project manager will lose all delivery authority", "The governance board will become too large", "Decisions may not reflect user needs or acceptance criteria", "The escalation process will become unnecessary", "Supplier costs will automatically increase"], "a": [2], "w": "Governance decisions need appropriate representation so user needs and acceptance priorities are considered."}, {"i": "68a9384903a6", "t": "Project Management Fundamentals", "q": "A project delivers a new CRM system, but user adoption remains low and sales performance does not improve. Which statement best reflects the distinction being demonstrated?", "o": ["The project delivered outcomes but lacked defined outputs", "The project failed because it did not deliver its output", "The project delivered outputs but failed to realise outcomes", "The project cannot be assessed without stakeholder feedback", "The project succeeded because outputs were delivered within scope"], "a": [2], "w": "The CRM system is an output, but improved sales is the intended outcome, which was not achieved.", "n": {"1": "The output was delivered; failure relates to outcomes.", "0": "Outcomes were not achieved.", "4": "Success requires more than output delivery.", "3": "The distinction is clear without further input."}}, {"i": "59000b185b47", "t": "Project Management Fundamentals", "q": "A team delivers a software tool exactly as specified, but users adapt it in unexpected ways to generate additional benefits. What does this illustrate?", "o": ["Outcomes may differ from intended outputs", "Outputs should not be defined at project start", "Outcomes emerge from how outputs are used", "Outputs can directly control outcomes", "Outputs and outcomes are independent and unrelated"], "a": [2], "w": "Outcomes depend on how outputs are applied in practice.", "n": {"3": "Outputs do not fully control outcomes.", "0": "Outcomes do not differ from outputs; they are distinct.", "4": "They are related but distinct.", "1": "Outputs must be defined."}}]}
+{
+  "1": [
+    {
+      "i": "5f52e75c9ce0",
+      "t": "Project Management Fundamentals",
+      "q": "During an induction, a sponsor asks new team members to separate undertakings that qualify as projects from routine operational work, naming the attributes APM treats as definitional. Which TWO characteristics are essential to classifying a piece of work as a project?",
+      "o": [
+        "It produces a unique, bespoke output rather than a repeated one",
+        "It is overseen by a governance board that approves decisions",
+        "It is staffed by a dedicated, cross-functional team",
+        "It is temporary, with a defined beginning and end",
+        "It is funded through an approved budget and business case"
+      ],
+      "a": [
+        0,
+        3
+      ],
+      "w": "APM defines a project as a unique, transient endeavour, so the two defining attributes are its temporary nature and the uniqueness of what it delivers. Approved funding, a cross-functional team and a governance board are all common to projects but are equally found in operations and programmes, so they do not distinguish a project.",
+      "m": 1,
+      "n": {
+        "1": "Governance supports delivery but does not define a project; operations and programmes are governed as well.",
+        "2": "A cross-functional team is typical of projects but is not part of APM's definition; operational teams can be cross-functional too.",
+        "4": "Approved funding is common to projects, programmes and much operational work; it is not what distinguishes a project."
+      }
+    },
+    {
+      "i": "dd6ec70754d2",
+      "t": "Life Cycles",
+      "q": "A sponsor is choosing a life-cycle approach for an initiative whose success depends on how the delivered capability performs in everyday use, not merely on completing the outputs. Which TWO situations justify adopting an extended life cycle?",
+      "o": [
+        "The outcomes must be verified in use, not just the outputs delivered",
+        "The scope and outputs are fully fixed and certain at the outset",
+        "All of the value is realised the moment the outputs are handed over",
+        "The project must close as soon as the outputs are complete",
+        "Benefits will accrue gradually once the output is in operational use"
+      ],
+      "a": [
+        0,
+        4
+      ],
+      "w": "An extended life cycle adds adoption and benefits-realisation stages beyond handover, so it is justified when benefits accrue gradually in use and when the outcomes (not just the outputs) must be verified. Realising all value at handover, closing at output completion, and fully fixed scope all argue against an extension or concern a different life-cycle decision.",
+      "m": 1,
+      "n": {
+        "1": "Fixed, certain scope informs the choice between a linear and an iterative life cycle, not whether to extend into adoption and benefits.",
+        "2": "If value is fully realised at handover there is nothing for an extension to manage; this argues against extending.",
+        "3": "Closing at output completion is the standard life cycle; it is the opposite of extending into benefits realisation."
+      }
+    },
+    {
+      "i": "47ef126828ce",
+      "t": "Project Management Fundamentals",
+      "q": "A house-building firm runs an estate where crews put up identical units to the same standardised design, method and sequence, week after week. Each unit has its own start and finish, but the work varies little from one to the next. How should this work most appropriately be classified?",
+      "o": [
+        "A project, because each house has its own defined completion date",
+        "Business as usual, because the work is repeatable and lacks uniqueness even though each unit is time-bound",
+        "A hybrid of project and business as usual because the work repeats within a wider endeavour",
+        "Business as usual only if the estate has no external stakeholders",
+        "A project, because each house is a distinct physical output"
+      ],
+      "a": [
+        1
+      ],
+      "w": "Although each unit is time-bound, the work is repeatable and essentially identical, so APM would classify it as business as usual rather than a project, because it lacks uniqueness. Producing discrete outputs or having per-unit completion dates reflects routine scheduling, not the uniqueness that defines a project; classification follows the characteristics of the work, not stakeholder arrangements.",
+      "n": {
+        "0": "A completion date per unit reflects routine scheduling, not the uniqueness that defines a project.",
+        "2": "APM classifies work by its characteristics (unique and transient versus repeatable); 'hybrid' is not a classification of the work itself here.",
+        "3": "Stakeholders, internal or external, do not determine whether work is a project or business as usual.",
+        "4": "Producing discrete outputs does not make work a project; business as usual also yields discrete outputs."
+      }
+    },
+    {
+      "i": "5ae034bd9fe2",
+      "t": "Governance Arrangements",
+      "q": "A newly formed governance board wants its decisions to be consistent and defensible, so similar requests are handled the same way each time rather than case by case. Which TWO elements should its decision framework normally set out?",
+      "o": [
+        "A fixed roster of pre-approved suppliers for every purchase",
+        "The level of authority required for each type of decision",
+        "The day-to-day communication schedule for the delivery team",
+        "The detailed task-level method teams must follow to do the work",
+        "The criteria against which options will be compared and selected"
+      ],
+      "a": [
+        1,
+        4
+      ],
+      "w": "A decision framework makes decisions consistent by defining the level of authority needed for each type of decision and the criteria against which options are compared. Task-level methods, an approved-supplier roster and the team's communication schedule are delivery or management-plan matters, not the substance of a governance decision framework.",
+      "m": 1
+    },
+    {
+      "i": "77c8b659ff3a",
+      "t": "Planning",
+      "q": "A project manager has sequenced the work without taking any account of the float on individual activities. An assurance reviewer warns that this oversight carries consequences. Which TWO risks arise from ignoring float when making scheduling decisions?",
+      "o": [
+        "Total project cost falling automatically",
+        "Slippage on activities feeding the critical path going unnoticed until completion slips",
+        "Progress being reported earlier than it is actually achieved",
+        "The schedule gaining flexibility that shortens the overall duration",
+        "Resources being misallocated because slack on non-critical work is not recognised"
+      ],
+      "a": [
+        1,
+        4
+      ],
+      "w": "Without float information the manager cannot see which activities feed the critical path, so slippage there can go unnoticed, and slack on non-critical work is not recognised, leading to resources being misallocated. Added flexibility, automatic cost reduction and earlier-than-actual reporting are not consequences of ignoring float.",
+      "m": 1
+    },
+    {
+      "i": "f38c6fe3ed69",
+      "t": "Governance Arrangements",
+      "q": "After an incident where a serious problem was raised too late and to the wrong manager, a sponsor wants escalation to be more disciplined on future projects. Which TWO measures would most strengthen escalation discipline?",
+      "o": [
+        "Encouraging the team to escalate every variance regardless of size",
+        "Increasing the frequency of routine highlight reports to the sponsor",
+        "Agreeing tolerance thresholds at the outset so a forecast breach triggers escalation",
+        "Defining who holds authority to approve exceptions when tolerances are exceeded",
+        "Giving the project manager authority to approve all exceptions without reference to the board"
+      ],
+      "a": [
+        2,
+        3
+      ],
+      "w": "Escalation becomes disciplined when tolerance thresholds are agreed at the outset so a forecast breach triggers escalation, and when it is clear who holds authority to approve exceptions. Escalating every variance, letting the manager approve all exceptions alone, and simply reporting more often do not create controlled, timely escalation.",
+      "m": 1
+    },
+    {
+      "i": "b7ebd015279f",
+      "t": "Planning",
+      "q": "A sponsor has asked the project manager to bring the planned completion date forward and wants the most effective scheduling response. Where in the network should compression effort be directed to shorten overall duration?",
+      "o": [
+        "Increase the schedule contingency allowance",
+        "Extend the durations of the critical activities",
+        "Reduce the duration of activities on the critical path",
+        "Add more float into the network",
+        "Shorten the durations of non-critical activities that already have float"
+      ],
+      "a": [
+        2
+      ],
+      "w": "Overall duration is governed by the critical path, so only reducing the duration of critical activities shortens the project. Adding contingency or float and extending critical activities lengthen or pad the schedule, and shortening non-critical activities that already have float leaves the critical path unchanged."
+    },
+    {
+      "i": "ec2d07f00b7f",
+      "t": "Governance Arrangements",
+      "q": "A governance board commissions assurance reports from an independent reviewer during delivery. What is the primary purpose of this oversight activity?",
+      "o": [
+        "To give the governance board confidence that delivery, risks and controls remain appropriate",
+        "To remove the need for any further stakeholder consultation",
+        "To transfer accountability from the sponsor to the reviewer",
+        "To take over the project manager's delivery responsibilities",
+        "To approve each operational decision taken during delivery"
+      ],
+      "a": [
+        0
+      ],
+      "w": "Assurance gives the governance board independent confidence that delivery, risks and controls remain appropriate and aligned; it does not take over the manager's role, approve operational decisions, move accountability to the reviewer, or replace stakeholder consultation."
+    },
+    {
+      "i": "cae6115a71b0",
+      "t": "Planning",
+      "q": "When monitoring progress, a project manager tracks only the activities on the critical path and ignores those carrying small amounts of float. A colleague warns that this narrow focus is hazardous. What risk does it create?",
+      "o": [
+        "The remaining critical activities will automatically be delayed",
+        "Resources will necessarily become over-allocated",
+        "Near-critical activities could consume their float and become critical without being noticed",
+        "The project will finish earlier than planned",
+        "The schedule baseline will recalculate itself incorrectly"
+      ],
+      "a": [
+        2
+      ],
+      "w": "Near-critical activities can quietly consume their float and become critical without being noticed, which is why they must also be monitored. The project will not necessarily finish early, the baseline does not recalculate itself, critical activities are not automatically delayed, and over-allocation is not a necessary result."
+    },
+    {
+      "i": "0c746581ee4a",
+      "t": "Planning",
+      "q": "A delay occurs on an activity that was shown as critical, yet the project completion date does not change at all. What is the most plausible explanation?",
+      "o": [
+        "The delay was too small to measure",
+        "There was float available on the critical path to absorb it",
+        "The activity was not genuinely critical, because true critical activities have zero float",
+        "Extra resources were added to crash the activity and recover the lost time",
+        "Dependencies feeding the activity had been removed"
+      ],
+      "a": [
+        2
+      ],
+      "w": "A genuinely critical activity has zero float, so any delay must push completion; if completion did not move, the activity was not truly on the critical path. 'Float on the critical path' is a contradiction, removed dependencies and a negligible delay are weaker explanations, and crashing with extra resources is possible but is not the most plausible reason here."
+    },
+    {
+      "i": "65c7bac1f295",
+      "t": "Governance Arrangements",
+      "q": "A project manager escalates a supplier dispute to the sponsor because it threatens agreed delivery tolerances. The sponsor criticises the escalation as unnecessary detail. What is the best assessment?",
+      "o": [
+        "The project manager acted correctly, because the dispute threatened agreed tolerances",
+        "The dispute should only be reported in the project closure report",
+        "Escalation should wait until the additional cost has actually been incurred",
+        "The sponsor is right, because supplier matters are never a governance concern",
+        "The team should resolve all supplier disputes without ever escalating"
+      ],
+      "a": [
+        0
+      ],
+      "w": "Because the dispute threatened agreed tolerances, escalation was appropriate so the governance role could decide or support the decision. Supplier issues are not automatically outside governance, the team cannot absorb everything, delaying to closure or until cost is incurred defeats the purpose of escalation."
+    },
+    {
+      "i": "2bcaf93bfeb2",
+      "t": "Life Cycles",
+      "q": "A programme board is deciding whether to adopt an extended life cycle for an initiative whose value will only become apparent once the delivered capability is in use. Which TWO benefits are most associated with using an extended life cycle?",
+      "o": [
+        "Scope can be frozen and left unchanged throughout",
+        "The intended outcomes can be verified once the capability is in operational use",
+        "Value realisation is improved because benefits are actively managed after handover",
+        "Earlier project closure immediately after the outputs are handed over",
+        "A reduced need for a business case"
+      ],
+      "a": [
+        1,
+        2
+      ],
+      "w": "An extended life cycle lets the intended outcomes be verified in operational use and improves value realisation because benefits are actively managed after handover. Earlier closure, a reduced need for a business case and a frozen scope are not benefits of extension and in places contradict it.",
+      "m": 1,
+      "n": {
+        "0": "Freezing scope concerns the linear-versus-iterative choice, not the benefit of extending into benefits realisation.",
+        "3": "Extension continues beyond handover, so it does not bring closure forward; this is the opposite effect.",
+        "4": "The business case still underpins the benefits that the extension exists to realise."
+      }
+    },
+    {
+      "i": "1f2b43e6357b",
+      "t": "Life Cycles",
+      "q": "A project has delivered its outputs and the team wants to close immediately rather than continue into an extended life cycle. The assurance reviewer warns the sponsor what could be lost by stopping at handover. Which TWO risks arise if an extended life cycle is not used?",
+      "o": [
+        "The project baseline becomes harder to set at the outset",
+        "A lessons-learned review cannot be carried out",
+        "The intended outcomes are never verified in operational use",
+        "The outputs are delivered later than their planned dates",
+        "Benefits set out in the business case may never be realised"
+      ],
+      "a": [
+        2,
+        4
+      ],
+      "w": "Without the extension the benefits set out in the business case may never be realised and the outcomes are never verified in use. A harder-to-set baseline, later output delivery and an inability to run a lessons-learned review are not consequences of omitting the extension.",
+      "m": 1,
+      "n": {
+        "0": "Baseline setting happens during planning and is unaffected by whether the life cycle is extended.",
+        "1": "Lessons-learned reviews are part of closure and can be held with or without an extended life cycle.",
+        "3": "Extension follows output delivery, so it does not affect when outputs are delivered."
+      }
+    },
+    {
+      "i": "606818d78442",
+      "t": "Planning",
+      "q": "A project manager is reviewing a schedule and wants to anticipate which type of change would shift the critical path and so alter overall duration. Which change is most likely to do so?",
+      "o": [
+        "Improving communication between stakeholders",
+        "Adding resources to a task that is not on the critical path",
+        "Reordering two independent tasks that both have float",
+        "Increasing the duration of an activity already on the critical path",
+        "Reducing the duration of a non-critical activity that has float"
+      ],
+      "a": [
+        3
+      ],
+      "w": "Increasing the duration of an activity already on the critical path directly lengthens that path and the project. Adding resources to a non-critical task, improving communication, reordering independent tasks with float and shortening a non-critical activity with float all leave the critical path unchanged."
+    },
+    {
+      "i": "d3e3057f0a40",
+      "t": "Project Management Fundamentals",
+      "q": "A finance director is reviewing several strands of work to decide which should be governed as a project: she wants the one that is genuinely temporary and unique and produces a defined change rather than sustaining existing operations. Which most clearly represents a project?",
+      "o": [
+        "Processing the daily flow of customer orders",
+        "Running monthly financial reporting from standard templates",
+        "Applying routine security patches to live systems",
+        "Implementing a new enterprise resource planning (ERP) system",
+        "Updating employee records held in the HR system"
+      ],
+      "a": [
+        3
+      ],
+      "w": "Implementing a new ERP system is a transient, unique endeavour that delivers a defined change, matching the APM definition of a project. Monthly reporting from templates, routine patching, daily order processing and record updates are all repeatable operational activities (business as usual).",
+      "n": {
+        "0": "Daily order processing is continuous operational activity.",
+        "1": "Routine, repeated reporting is business as usual, not a unique endeavour.",
+        "2": "Ongoing maintenance is repeatable operational work, not a project.",
+        "4": "Routine record updates are repeatable business-as-usual tasks."
+      }
+    },
+    {
+      "i": "a12b28d8bcbd",
+      "t": "Governance Arrangements",
+      "q": "A newly appointed project manager is agreeing with the sponsor which matters should be raised to the governance board rather than handled within the team. Which TWO situations should normally trigger escalation?",
+      "o": [
+        "A forecast that an agreed tolerance will be breached",
+        "A change that the project manager is already authorised to approve",
+        "A risk that remains comfortably within its assessed tolerance",
+        "A decision that falls outside the project manager's delegated authority",
+        "A slippage that can be absorbed within existing float and contingency"
+      ],
+      "a": [
+        0,
+        3
+      ],
+      "w": "Escalation is warranted when a tolerance is forecast to be breached and when a decision falls outside the manager's delegated authority. A risk within its tolerance, a change the manager is already authorised to approve, and slippage absorbable within float and contingency can all be handled without escalation.",
+      "m": 1
+    },
+    {
+      "i": "9768ca0d388d",
+      "t": "Planning",
+      "q": "An assessor asks a project manager to set out precisely what makes an activity 'critical' within a network diagram, rather than a loose impression of importance. Which TWO characteristics define a critical activity?",
+      "o": [
+        "It requires the most specialist resources",
+        "Any slippage on it directly delays project completion",
+        "It has the longest duration of any activity in the network",
+        "It has zero float",
+        "It carries the greatest number of dependencies"
+      ],
+      "a": [
+        1,
+        3
+      ],
+      "w": "A critical activity has zero float, and any slippage on it directly delays project completion. The longest duration, the most dependencies and the heaviest specialist-resource demand are tempting but none is the defining test of criticality.",
+      "m": 1
+    },
+    {
+      "i": "cc009d08772f",
+      "t": "Project Management Fundamentals",
+      "q": "A digital transformation initiative is described as 'ongoing, evolving, and continuously improving processes'. Why is this description problematic when defining it as a project?",
+      "o": [
+        "It overstates the importance of long-term outcomes",
+        "It gives no clarity on the defined project outputs",
+        "It ignores the need for ongoing stakeholder engagement",
+        "It conflicts with the temporary, transient nature a project requires",
+        "It implies a complete absence of governance arrangements"
+      ],
+      "a": [
+        3
+      ],
+      "w": "A project is temporary and transient, so a description emphasising ongoing, continuous evolution conflicts with that defining attribute and points instead to business as usual or programme activity. The absence of output clarity, governance or stakeholder engagement, and the role of outcomes, are not the core problem with the description.",
+      "n": {
+        "0": "Long-term outcomes remain relevant; the issue is the lack of temporariness.",
+        "1": "Output clarity is a planning matter; the description's core problem is that it is not time-bound.",
+        "2": "Stakeholder engagement is not the defining attribute at stake here.",
+        "4": "The description says nothing about governance; that is not what makes it problematic."
+      }
+    },
+    {
+      "i": "c22c96f3815c",
+      "t": "Planning",
+      "q": "A project manager is examining a network diagram and wants to identify which activities lie on the critical path by applying the correct defining test, reasoning from the underlying rule. Which situation most accurately indicates that an activity is on the critical path?",
+      "o": [
+        "It is the first activity in the schedule",
+        "It has the single longest duration in the project",
+        "It is the most technically complex task",
+        "It consumes the most resources",
+        "It has zero float and any delay to it delays project completion"
+      ],
+      "a": [
+        4
+      ],
+      "w": "An activity is on the critical path when it has zero float and any delay to it delays project completion. Being the most complex, the most resource-hungry, the first in the schedule, or simply the longest single activity are not the defining test."
+    },
+    {
+      "i": "a905aaa807e6",
+      "t": "Project Management Fundamentals",
+      "q": "A programme manager claims a long-running internal reporting initiative is still a project because it originally had funding approval and produced a new dashboard. The team now continuously updates reports and adds minor features every month. Which judgement best aligns with the APM definition?",
+      "o": [
+        "It remains a project because its output can still be enhanced over time",
+        "It is a project only while the dashboard keeps evolving to stakeholder feedback",
+        "It remains a project because it originally had a defined start and approved funding",
+        "It is no longer a project, because the work has become continuous operational activity",
+        "It is a project because it involves stakeholders and delivers organisational value"
+      ],
+      "a": [
+        3
+      ],
+      "w": "Once the work has become continuous and repetitive it has transitioned into business as usual, even though it began as a project, so it is no longer a project. Ongoing enhancement, responsiveness to feedback, the original start and funding, and stakeholder value do not preserve project status when the work is no longer transient and unique.",
+      "n": {
+        "0": "Ongoing enhancement is a hallmark of business as usual, not continued project status.",
+        "1": "Continuous evolution points to operations; it does not keep the work a project.",
+        "2": "Historical characteristics do not define current classification; the work is now repetitive.",
+        "4": "Stakeholder value alone does not distinguish a project from business as usual."
+      }
+    }
+  ],
+  "2": [
+    {
+      "i": "e29465b5a646",
+      "t": "Planning",
+      "q": "A project manager is briefing an apprentice on how float behaves within a schedule, wanting the apprentice to keep only the accurate statements and set aside the misconceptions. Which TWO statements about float are correct?",
+      "o": [
+        "Float removes uncertainty from the schedule",
+        "Float stays fixed for an activity throughout the project",
+        "Float exists only on activities on the critical path",
+        "Float can absorb a delay without affecting the project completion date",
+        "Float gives flexibility in when non-critical activities can be scheduled"
+      ],
+      "a": [
+        3,
+        4
+      ],
+      "w": "Float gives flexibility in when non-critical activities can be scheduled and can absorb a delay without affecting the completion date. Float exists on non-critical activities (critical activities have zero float), it is recalculated as the schedule changes rather than fixed, and it does not remove uncertainty.",
+      "m": 1
+    },
+    {
+      "i": "15ed9643a22a",
+      "t": "Governance Arrangements",
+      "q": "A delivery team offers three options to recover schedule slippage. The project board selects the cheapest without weighing the risk or benefit impact of each. What has most clearly failed?",
+      "o": [
+        "Procurement strategy",
+        "The quality of decision-making within governance",
+        "Team motivation",
+        "Resource planning",
+        "Technical configuration control"
+      ],
+      "a": [
+        1
+      ],
+      "w": "Choosing on cost alone ignores the balanced criteria a governance decision should apply, so the failure is in the quality of decision-making within governance. Team motivation, procurement strategy, configuration control and resource planning are not the issue demonstrated here."
+    },
+    {
+      "i": "bac386b31840",
+      "t": "Governance Arrangements",
+      "q": "A sponsor wants to assure herself that the governance board is genuinely providing oversight rather than merely receiving reports. Which TWO features indicate that oversight is working effectively?",
+      "o": [
+        "Regularly reviewing whether the project still aligns with business objectives",
+        "Monitoring whether the project is staying within agreed tolerances",
+        "Delegating the sponsor's accountability down to the delivery team",
+        "Avoiding escalation so that delivery speed is preserved",
+        "Approving every minor decision taken at team level"
+      ],
+      "a": [
+        0,
+        1
+      ],
+      "w": "Effective oversight regularly checks that the project still aligns with business objectives and monitors whether it is staying within agreed tolerances. Avoiding escalation, delegating the sponsor's accountability to the team, and approving every minor team-level decision are signs of weak or misdirected governance.",
+      "m": 1
+    },
+    {
+      "i": "08285ab87abf",
+      "t": "Project Management Fundamentals",
+      "q": "A project team is asked to implement a process that has already been used successfully in another division, with only minimal changes. Which factor most challenges whether this work should be treated as a project?",
+      "o": [
+        "The lack of uniqueness in work that largely replicates an existing process",
+        "The requirement to deliver within a set timeframe",
+        "The presence of stakeholders across several divisions",
+        "The need for formal governance approval",
+        "The existence of predefined deliverables"
+      ],
+      "a": [
+        0
+      ],
+      "w": "Replicating an established process with minimal change erodes the uniqueness that APM treats as a defining attribute of a project, which is the factor that most challenges its classification. Predefined deliverables, governance approval, a set timeframe and cross-divisional stakeholders are present in both projects and operational work, so none of them challenges the classification.",
+      "n": {
+        "1": "A time constraint alone does not define a project; it is not the challenging factor.",
+        "2": "Stakeholders are present in both projects and operational work, so this is not decisive.",
+        "3": "Governance applies well beyond projects, so it does not challenge whether this is a project.",
+        "4": "Deliverables exist in both projects and business as usual, so they do not challenge the classification."
+      }
+    },
+    {
+      "i": "28565d5799c5",
+      "t": "Planning",
+      "q": "Midway through delivery, a project manager wants to anticipate which developments could cause the critical path to shift to a different sequence of activities. Which TWO scenarios could cause the critical path to change?",
+      "o": [
+        "Reducing float on a non-critical task without delaying it",
+        "Increasing the duration of an activity on the current critical path",
+        "Improving communication within the team",
+        "Adding contingency time at the end of the schedule",
+        "A delay on a near-critical path that exhausts its remaining float"
+      ],
+      "a": [
+        1,
+        4
+      ],
+      "w": "The critical path can shift if an activity on the current path lengthens, or if a near-critical path exhausts its float through delay and overtakes it. Adding end-of-schedule contingency, trimming float on a non-critical task without delaying it, and improving team communication do not change which path is critical.",
+      "m": 1
+    },
+    {
+      "i": "f6b77579ce4c",
+      "t": "Planning",
+      "q": "During a schedule review, the project manager finds that one activity has been calculated with negative float. What does negative float on this activity tell her about the project's position?",
+      "o": [
+        "The activity has no dependencies",
+        "The critical path has been shortened",
+        "The activity is running ahead of schedule",
+        "The activity cannot be completed in time to meet the planned end date",
+        "The project as a whole is ahead of plan"
+      ],
+      "a": [
+        3
+      ],
+      "w": "Negative float means there is less time available than the activity needs, so it cannot be completed in time to meet the planned end date; the schedule is behind. It does not indicate an absence of dependencies, being ahead of schedule, a shortened critical path or a project that is ahead of plan."
+    },
+    {
+      "i": "edb5e378b6a2",
+      "t": "Governance Arrangements",
+      "q": "An assurance reviewer finds that a portfolio's governance oversight is applied only intermittently and superficially, and prepares to explain the dangers to the sponsor. Which TWO risks does weak governance oversight create?",
+      "o": [
+        "The project drifting away from its strategic business objectives",
+        "Lower reporting overhead for the delivery team",
+        "Major issues being identified too late to act on them",
+        "Greater team autonomy that improves morale",
+        "More time freed up for delivery because of the lighter oversight"
+      ],
+      "a": [
+        0,
+        2
+      ],
+      "w": "Weak oversight lets major issues surface too late to act on and allows projects to drift away from their strategic objectives. Freed-up delivery time, lower reporting overhead and greater autonomy are tempting 'silver linings' but are not genuine benefits of weak oversight.",
+      "m": 1
+    },
+    {
+      "i": "a85675cc0b2a",
+      "t": "Project Management Fundamentals",
+      "q": "A manager defines a project as 'any work that has a start and an end date'. What is the most accurate critique of this statement?",
+      "o": [
+        "It ignores the need to engage and involve stakeholders",
+        "It wrongly assumes that all business-as-usual work is continuous",
+        "It overemphasises delivering outputs rather than achieving useful outcomes",
+        "It overlooks the governance structures that every project requires",
+        "It fails to recognise that a project's work must also be unique, not just time-bound"
+      ],
+      "a": [
+        4
+      ],
+      "w": "Temporariness alone is insufficient: a project's work must also be unique, so the critique is that the definition omits uniqueness. Governance, the outputs-versus-outcomes balance, assumptions about BAU and stakeholder engagement are not the central omission.",
+      "n": {
+        "0": "Stakeholder engagement is not the defining factor the statement leaves out.",
+        "1": "The statement makes no claim about business as usual; the missing element is uniqueness.",
+        "2": "The outputs-versus-outcomes point is not the central omission here.",
+        "3": "Governance is not part of the core definition of a project."
+      }
+    },
+    {
+      "i": "3f2cc8a5e429",
+      "t": "Planning",
+      "q": "On a delivery schedule, an activity on the critical path finishes ahead of its planned finish date, and no other constraint currently limits the work that follows. What is the most likely impact on the timeline?",
+      "o": [
+        "The project will automatically finish ahead of its deadline",
+        "Float will increase evenly across all of the remaining activities",
+        "The dependent activities that follow will be delayed as a result",
+        "The project end date may improve, provided no other constraint limits the following work",
+        "The critical path through the network will cease to exist"
+      ],
+      "a": [
+        3
+      ],
+      "w": "Finishing a critical activity early can pull the project end date forward, provided no other constraint limits the following work. Dependent activities are not delayed, float does not increase evenly everywhere, the critical path is not eliminated, and 'automatically' finishing early overstates it because other constraints may still bind."
+    },
+    {
+      "i": "db4c2f02b1ad",
+      "t": "Project Management Fundamentals",
+      "q": "During initiation a sponsor stresses that success will be judged by improved customer satisfaction rather than by deploying the system. What is this primarily highlighting?",
+      "o": [
+        "Projects should not focus on technical deliverables at all",
+        "Outcomes matter more than outputs when defining the project's value",
+        "Outputs and outcomes are interchangeable for success",
+        "Customer satisfaction is purely an operational metric",
+        "Outputs should be dropped in favour of deliverables"
+      ],
+      "a": [
+        1
+      ],
+      "w": "It highlights that outcomes (the benefits and value realised, such as improved satisfaction) matter more than the outputs (the deployed system) when defining the project's value. Outputs are still needed, satisfaction can be a valid project outcome, and outputs and outcomes are distinct rather than interchangeable.",
+      "n": {
+        "0": "Technical deliverables (outputs) are still required to enable the outcomes.",
+        "2": "They are distinct concepts: outputs are delivered, outcomes are the resulting benefits.",
+        "3": "Improved satisfaction can be a legitimate project outcome, not merely operational.",
+        "4": "Outputs are the deliverables and remain necessary; they are not set aside."
+      }
+    },
+    {
+      "i": "cecb1958644e",
+      "t": "Planning",
+      "q": "A plan review finds that the project's milestones are described vaguely, with no clear criteria for when each is reached. Which TWO risks arise from such poorly defined milestones?",
+      "o": [
+        "Milestones become easier to report because they are flexible",
+        "The delivery team gains useful scheduling freedom",
+        "Decision points become misaligned because it is unclear when each milestone is met",
+        "Fewer governance reviews are needed",
+        "Progress measurement becomes ambiguous"
+      ],
+      "a": [
+        2,
+        4
+      ],
+      "w": "Vague milestones misalign the decision points that depend on them and make progress measurement ambiguous. Easier reporting, fewer governance reviews and extra scheduling freedom are tempting 'upsides' but are not genuine benefits of poorly defined milestones.",
+      "m": 1
+    },
+    {
+      "i": "c26528c014c0",
+      "t": "Governance Arrangements",
+      "q": "A governance group approves a project but does not define decision rights, tolerance limits or escalation thresholds. What is the most likely consequence?",
+      "o": [
+        "The project board becomes unnecessary",
+        "The project manager will gain clearer autonomy",
+        "The project will need less reporting",
+        "Decisions become inconsistent and accountability becomes unclear",
+        "Stakeholder engagement will improve by itself"
+      ],
+      "a": [
+        3
+      ],
+      "w": "Without decision rights, tolerances and escalation thresholds, decisions become inconsistent and accountability is unclear. It does not reduce the need for reporting, improve stakeholder engagement by itself, give the manager cleaner autonomy, or make the board unnecessary."
+    },
+    {
+      "i": "2dfbfd2d95e7",
+      "t": "Governance Arrangements",
+      "q": "On a business-change project, the person who represents the end users is left out of the governance decisions that set the priorities for accepting deliverables. What is the most likely risk?",
+      "o": [
+        "The project manager will lose all delivery authority",
+        "The escalation process will become unnecessary",
+        "Supplier costs will rise automatically",
+        "The governance board will grow too large",
+        "Decisions may not reflect user needs or the acceptance criteria that matter to them"
+      ],
+      "a": [
+        4
+      ],
+      "w": "Without that representation, governance decisions may not reflect user needs or the acceptance criteria that matter to them. The manager does not lose all delivery authority, the board does not necessarily grow too large, escalation is not made unnecessary, and supplier costs do not rise automatically."
+    },
+    {
+      "i": "68a9384903a6",
+      "t": "Project Management Fundamentals",
+      "q": "A project delivers a new CRM system, but user adoption stays low and sales performance does not improve. Which statement best reflects the distinction being demonstrated?",
+      "o": [
+        "The project succeeded, because the output was delivered within scope",
+        "The project failed because it never delivered its output",
+        "The project delivered outcomes but lacked a defined output",
+        "The project cannot be judged without further stakeholder feedback",
+        "The project delivered its output but failed to realise the intended outcome"
+      ],
+      "a": [
+        4
+      ],
+      "w": "The CRM system is the output, which was delivered, but the intended outcome (better sales performance) was not realised, so the project delivered its output while failing to realise the outcome. The output was delivered, outcomes were not achieved, success needs more than output delivery, and the distinction is clear without further feedback.",
+      "n": {
+        "0": "Delivering the output within scope is not success if the intended outcome fails.",
+        "1": "The output (the CRM system) was delivered; the shortfall is in the outcome.",
+        "2": "It is the other way round: the output exists but the outcome was not realised.",
+        "3": "The output/outcome distinction is already clear from the facts given."
+      }
+    },
+    {
+      "i": "59000b185b47",
+      "t": "Project Management Fundamentals",
+      "q": "A team delivers a software tool exactly as specified, but users adapt it in unexpected ways that generate additional benefits. What does this best illustrate?",
+      "o": [
+        "Outputs need not be defined at the start of the project",
+        "Outputs and outcomes are one and the same thing",
+        "Outputs fully determine the outcomes that are achieved",
+        "Outcomes emerge from how the outputs are actually used",
+        "Outputs and outcomes are entirely independent and unrelated"
+      ],
+      "a": [
+        3
+      ],
+      "w": "It illustrates that outcomes emerge from how outputs are actually used, not solely from the output as specified. Outputs do not fully determine outcomes, outputs and outcomes are distinct rather than identical, outputs must still be defined, and the two are related rather than entirely independent.",
+      "n": {
+        "0": "Outputs must still be defined; the point is about how they are used.",
+        "1": "They are distinct: the output is what is delivered, the outcome is the resulting benefit.",
+        "2": "The example shows use, not the output alone, shaping the benefits realised.",
+        "4": "They are related: outcomes arise from how outputs are used."
+      }
+    }
+  ]
+}

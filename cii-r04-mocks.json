@@ -1,1 +1,1182 @@
-{"1":[{"i":"12d82fd924d5","t":"State Pension Schemes","m":0,"q":"In which year did the basic State Pension start under the National Insurance scheme that followed the Beveridge Report?","o":["1961","1908","1978","1948"],"a":[3],"w":"The basic State Pension, a flat-rate contributory pension funded through National Insurance, began in 1948 following the Beveridge Report.","n":{"0":"1961 is when the Graduated Retirement Benefit started, an earnings-related addition to the basic pension.","1":"1908 saw the first means-tested old age pension, which was not part of the National Insurance scheme.","2":"1978 is when SERPS, the State Earnings Related Pension Scheme, began."}},{"i":"f91a840e0426","t":"Drawing Pension Benefits","m":0,"q":"In the 2026/27 tax year, what is the latest that a State Pension claim can normally be backdated?","o":["Up to 6 months","Up to 24 months","Up to 3 months","Up to 12 months"],"a":[3],"w":"A State Pension claim can be backdated by up to 12 months. Beyond that, the unclaimed period is treated as deferral.","n":{"0":"6 months is too short; backdating is available for up to 12 months.","1":"There is no 24-month backdating. The limit is 12 months; earlier periods count as deferral.","2":"3 months is too short; backdating is available for up to 12 months."}},{"i":"117b7af28895","t":"Defined Benefit Schemes","m":0,"q":"Rhys has 30 years' pensionable service in a final salary scheme with an accrual rate of 1/60th. His final pensionable salary is £45,000. What is his annual pension at normal pension age, before any commutation?","o":["£13,500","£22,500","£30,000","£16,875"],"a":[1],"w":"Pension = accrual rate x pensionable service x final pensionable salary = 1/60 x 30 x £45,000 = £22,500 a year.","n":{"0":"£13,500 treats the accrual rate as 1% of salary a year (1/100th), not 1/60th.","2":"£30,000 is two-thirds of salary, which a 1/60th scheme only gives after 40 years' service, not 30.","3":"£16,875 uses an accrual rate of 1/80th (30/80 x £45,000) instead of 1/60th."}},{"i":"1d45302f32be","t":"Retirement Planning Aims & Investment","m":0,"q":"When planning for retirement, what is the MAIN purpose of comparing a client's target retirement income with their existing provision?","o":["To identify the shortfall to be funded","To set the client's attitude to risk","To calculate the annual allowance available","To decide the client's State Pension age"],"a":[0],"w":"Quantifying aims means setting a target income, totting up existing provision (State Pension forecast, DB and DC pensions, other assets) and finding the shortfall. The shortfall then drives how much more must be saved, for how long and at what level of risk.","n":{"1":"Attitude to risk is assessed separately through questioning and profiling; it is not derived from the income comparison.","2":"The annual allowance limits tax-relieved pension savings. It has nothing to do with measuring the gap between target income and existing provision.","3":"State Pension age is set by legislation according to date of birth. It is an input to the plan, not an output of the comparison."}},{"i":"78da8e9a95ee","t":"Pensions Law & Regulation","m":0,"q":"The directors of Brightline Ltd deliberately moved valuable assets out of the company that sponsors its underfunded DB scheme. Which TPR power is designed to require a person involved to pay a sum into the scheme?","o":["A fixed penalty notice","An improvement notice","A contribution notice","A freezing order"],"a":[2],"w":"A contribution notice is a moral hazard power: TPR can require a person involved in an act (or failure to act) that detrimentally affects a DB scheme, such as stripping assets from the sponsor, to pay a specified sum into the scheme.","n":{"0":"A fixed penalty notice is a set fine, typically for automatic enrolment failures; it is paid to TPR, not into the scheme.","1":"An improvement notice directs someone to take steps to remedy a breach of pensions law; it does not demand a payment to the scheme.","3":"A freezing order temporarily stops benefits accruing or the scheme winding up while TPR investigates; it does not require a payment."}},{"i":"9e1275c61f37","t":"Pensions Law & Regulation","m":0,"q":"Under automatic enrolment at the statutory minimum in 2026/27, how is the 8% total contribution on qualifying earnings normally split?","o":["Employer 3%, worker 5% including tax relief","Employer 8%, with nothing from the worker","Employer 5%, worker 3% including tax relief","Employer 4%, worker 4% including tax relief"],"a":[0],"w":"The statutory minimum is 8% of qualifying earnings. The employer must pay at least 3%, and the worker pays the balance of 5%, which includes basic rate tax relief.","n":{"1":"An employer may choose to pay the full 8%, but the statutory minimum only requires 3% from the employer.","2":"This reverses the split: the employer minimum is 3%, not 5%.","3":"An equal 4%/4% split is not the statutory minimum; 4% is the worker's NET share under relief at source."}},{"i":"0a28b3900f55","t":"Retirement Planning Aims & Investment","m":0,"q":"In the usual order of financial priorities, which of the following normally comes BEFORE making extra retirement savings?","o":["Paying additional voluntary contributions","Opening a SIPP","Buying a lifetime annuity","Building an emergency cash fund"],"a":[3],"w":"Pension money is locked away until minimum pension age, so a client first needs an emergency cash fund (and to clear expensive debt and arrange protection). Otherwise an unexpected bill could force borrowing at high cost.","n":{"0":"AVCs are extra retirement saving. An emergency fund (and clearing expensive debt) normally comes first.","1":"A SIPP is a retirement saving wrapper, so opening one is retirement saving itself, not a prior step.","2":"An annuity is a way of drawing retirement income, not a priority to address before saving."}},{"i":"3c2c585cf3d7","t":"Defined Contribution Schemes","m":0,"q":"Amir dies aged 62 in December 2026 with an uncrystallised DC pot of £150,000. The scheme pays it as a lump sum to his daughter 8 months after being notified of his death. Amir had his full lump sum and death benefit allowance available. How is the payment treated for income tax?","o":["It is subject to a 45% special tax charge","It is taxed at Amir's own marginal rate","It is paid free of income tax","It is taxed at the daughter's marginal rate"],"a":[2],"w":"Amir died before age 75 and the lump sum was paid within 2 years of the scheme being notified of his death. £150,000 is well within his available lump sum and death benefit allowance (£1,073,100), so it is paid free of income tax.","n":{"0":"The 45% special lump sum death benefits charge applies where the member died at or after 75 and the lump sum is paid to a non-individual, such as a trust.","1":"Lump sum death benefits are never taxed at the deceased member's rate. Where tax applies it is charged on the recipient, or as a special charge.","3":"The recipient's marginal rate applies where the member died at or after 75, or where a lump sum is paid outside the 2-year window. Neither applies here."}},{"i":"484e1d679947","t":"Pensions Planning Context","m":0,"q":"Which type of pension scheme provides a pension based on the member's salary and length of service?","o":["Defined benefit scheme","Group personal pension","Defined contribution scheme","Stakeholder pension"],"a":[0],"w":"A defined benefit (DB) scheme promises a pension worked out from pensionable pay and pensionable service (for example 1/60th of final salary for each year). The employer bears the investment and longevity risk of meeting that promise.","n":{"1":"A group personal pension is a set of individual DC contracts arranged by an employer, so the benefit depends on the pot, not salary and service.","2":"A defined contribution scheme pays benefits from the member's own pot (contributions plus returns less charges), not from a salary and service formula.","3":"A stakeholder pension is a DC personal pension with capped charges; its benefits depend on the fund value."}},{"i":"c7e13f39592b","t":"Defined Contribution Schemes","m":0,"q":"Which of the following is a feature of a stakeholder pension?","o":["Contributions must be at least £100 a month","Members are guaranteed a pension of a set amount","Charges are capped and there are no exit penalties","Benefits can be taken from age 50 without penalty"],"a":[2],"w":"Stakeholder pensions (available since April 2001) must meet minimum standards: a charge cap of 1.5% a year for the first 10 years and 1% after that, no exit or transfer penalties, a default fund and a minimum contribution of no more than £20.","n":{"0":"The minimum contribution a stakeholder provider can require is no more than £20, which keeps the product accessible to small savers.","1":"A stakeholder pension is a DC arrangement. The pension depends on the pot built up, so no set amount is guaranteed.","3":"Normal minimum pension age is 55 in 2026/27 (rising to 57 from 6 April 2028). Benefits before then are only possible on ill-health grounds or with a protected pension age."}},{"i":"a3977eaa3647","t":"Pensions Law & Regulation","m":0,"q":"Which type of pension scheme is the Pension Protection Fund (PPF) designed to protect?","o":["Eligible private sector defined benefit schemes","Individual personal and stakeholder pensions","Unfunded public sector salary-related schemes","Defined contribution occupational schemes"],"a":[0],"w":"The PPF protects members of eligible private sector defined benefit (DB) schemes whose sponsoring employer has an insolvency event and whose scheme cannot pay at least PPF-level benefits.","n":{"1":"Personal and stakeholder pensions are DC contracts; any protection comes from the FSCS, not the PPF.","2":"Unfunded public sector schemes are backed by the government, not the PPF.","3":"DC schemes have no promised benefit to underwrite, so the PPF does not cover them; insured DC funds may fall under the FSCS instead."}},{"i":"9d8bda34b489","t":"Defined Benefit Schemes","m":0,"q":"Which statement about a defined benefit scheme is CORRECT?","o":["The pension is fixed by annuity rates at retirement","The member's pension depends mainly on fund growth","The employer meets the balance of the cost of benefits","The member's contribution rate rises if the fund falls"],"a":[2],"w":"In a DB scheme the member (if the scheme is contributory) pays a fixed rate set by the rules, and the employer pays the balance of the cost as advised by the actuary. This is why the employer bears the funding risk.","n":{"0":"Annuity rates at retirement determine income from a DC pot; a DB pension is set by the scheme formula.","1":"A pension that depends mainly on fund growth describes a DC scheme; a DB pension is set by a formula based on service and pay.","3":"Member contributions are normally a fixed percentage set by the rules; shortfalls are met by the employer."}},{"i":"f761639179e8","t":"Defined Contribution Schemes","m":0,"q":"Dana's DC pot was worth £80,000 at the start of the year. During the year contributions totalled £6,000, investment growth was £5,600 and charges were £700. What was her pot worth at the end of the year?","o":["£90,900","£92,300","£91,600","£85,600"],"a":[0],"w":"DC pot = opening value + contributions + growth - charges = £80,000 + £6,000 + £5,600 - £700 = £90,900.","n":{"1":"£92,300 adds the £700 charges instead of deducting them: £80,000 + £6,000 + £5,600 + £700.","2":"£91,600 ignores the charges altogether. Charges are deducted from a DC pot and reduce its value.","3":"£85,600 leaves out the £6,000 of contributions and only adds the growth."}},{"i":"342aaebf09c7","t":"Retirement Planning Aims & Investment","m":0,"q":"Margaret, aged 58, wants a gross retirement income of £32,000 a year in today's terms from age 67. She expects the full new State Pension (£241.30 a week in 2026/27) and a DB pension of £9,000 a year. Ignoring inflation, what annual shortfall must her other savings provide?","o":["£19,452.40","£10,452.40","£23,000.00","£13,385.20"],"a":[1],"w":"Full new State Pension: £241.30 x 52 = £12,547.60 a year. Existing provision = £12,547.60 + £9,000 = £21,547.60. Shortfall = £32,000 - £21,547.60 = £10,452.40 a year.","n":{"0":"This deducts the State Pension but forgets the £9,000 DB pension, which is part of her existing provision.","2":"This deducts only the DB pension and ignores the State Pension of £12,547.60 a year.","3":"This uses the basic State Pension of £184.90 a week (£9,614.80 a year). Margaret will receive the new State Pension of £241.30 a week."}},{"i":"42bb0b88e463","t":"Defined Benefit Schemes","m":0,"q":"Marcus, aged 45, is an active member of his employer's DB scheme. His partner is in a DC scheme. Which risk does Marcus mainly AVOID as a DB member that his partner bears?","o":["Changes to income tax rates in retirement","Pension sharing on a future divorce","Insolvency of the sponsoring employer","Poor annuity rates when he retires"],"a":[3],"w":"A DB pension is a promised income, so Marcus does not have to convert a fund into income at retirement and is not exposed to annuity rates. His partner must use her DC pot to buy income, so poor annuity rates would reduce her pension.","n":{"0":"Both Marcus and his partner will be taxed on pension income, so both are exposed to future tax changes.","1":"Pension sharing on divorce can apply to both DB and DC rights; it is not a risk avoided by DB membership.","2":"Employer insolvency is a risk DB members DO bear (if the scheme is underfunded, PPF compensation may be less than full benefits)."}},{"i":"0c7ba2d42de0","t":"State Pension Schemes","m":0,"q":"Which statement about the State Second Pension (S2P) is CORRECT?","o":["It replaced the basic pension in 2002 and ended in 2012","It ran from 1961 to 1975 on graduated contributions","It replaced SERPS in 2002 and ended in April 2016","It was a flat-rate pension that could not be contracted out"],"a":[2],"w":"S2P was the earnings-related additional State Pension from 2002, when it replaced SERPS, until the new State Pension began on 6 April 2016. Members of qualifying schemes could contract out of it.","n":{"0":"S2P sat on top of the basic State Pension rather than replacing it, and it ended in 2016, not 2012 (2012 is when DC contracting out ended).","1":"1961 to 1975 describes the Graduated Retirement Benefit, not S2P.","3":"S2P was additional (earnings-related) pension and DB schemes could contract out of it until April 2016."}},{"i":"7725356c2b67","t":"Pensions Law & Regulation","m":0,"q":"Which of the following is NOT one of The Pensions Regulator's statutory objectives?","o":["Reducing the risk of claims on the Pension Protection Fund","Protecting the benefits of members of work-based schemes","Approving the suitability of individual pension advice","Maximising employer compliance with automatic enrolment"],"a":[2],"w":"TPR's objectives (Pensions Act 2004 s5, as amended) include protecting members' benefits in work-based schemes, promoting good administration, reducing the risk of PPF claims, maximising AE compliance and minimising adverse impact on employers' sustainable growth. The suitability of individual advice is a matter for the FCA.","n":{"0":"Reducing the risk of situations arising that lead to PPF compensation claims is a TPR objective.","1":"Protecting the benefits of members of work-based pension schemes is one of TPR's core objectives.","3":"Maximising employer compliance with automatic enrolment duties was added as an objective by the Pensions Act 2008."}},{"i":"28c184bd2b7e","t":"HMRC Pensions Tax Regime","m":0,"q":"Which statement about contributions to registered pension schemes in the 2026/27 tax year is CORRECT?","o":["Contributions are capped at the £60,000 annual allowance","Contributions are capped at 100% of relevant UK earnings","Contributions above £3,600 gross are refused by schemes","There is no limit on contributions, only on tax relief"],"a":[3],"w":"Anyone can contribute any amount to a registered scheme. What is limited is the TAX RELIEF (100% of relevant UK earnings or £3,600 gross for personal contributions) and, through the annual allowance charge, the tax-advantaged amount saved each year.","n":{"0":"The annual allowance is not a contribution cap: contributions above it are allowed but the excess triggers the annual allowance charge.","1":"100% of relevant UK earnings limits the tax RELIEF on personal contributions; a member can still pay more without relief.","2":"£3,600 gross is the minimum relief limit for non-earners and low earners; schemes do not refuse larger contributions."}},{"i":"3ea035ae7ed1","t":"Drawing Pension Benefits","m":0,"q":"Colin is past State Pension age and still works as an employee, earning £45,000 a year. He has claimed his new State Pension. In the 2026/27 tax year, which statement is CORRECT?","o":["He still pays employee NICs, and his State Pension is tax-free","He pays employee NICs on his salary and on his State Pension","He pays no employee NICs, but his State Pension is taxable","He pays no employee NICs, and his State Pension is tax-free"],"a":[2],"w":"Employees over State Pension age stop paying employee (primary) Class 1 NICs, although the employer still pays. The State Pension itself is taxable income, paid gross, with the tax normally collected through Colin's PAYE code on his salary.","n":{"0":"Employee NICs stop at State Pension age, and the State Pension is taxable, not tax-free.","1":"NICs are never charged on the State Pension, and employee NICs stop at State Pension age.","3":"The NIC point is right, but the State Pension is taxable income even though it is paid gross."}},{"i":"798f4125f711","t":"HMRC Pensions Tax Regime","m":0,"q":"Nathan, aged 60, crystallises his whole defined contribution fund of £100,000 in 2026/27. He has never taken benefits and has his full lump sum allowance. What is the maximum pension commencement lump sum he can take?","o":["£75,000","£25,000","£33,333","£10,000"],"a":[1],"w":"A PCLS is normally up to 25% of the value crystallised, limited by the member's available lump sum allowance (£268,275). 25% × £100,000 = £25,000, well within the LSA.","n":{"0":"£75,000 is the 75% that would be designated to drawdown or used to buy an annuity, not the tax-free lump sum.","2":"£33,333 is one-third of the fund. The PCLS is a quarter of the value crystallised, not a third.","3":"£10,000 is the small pots lump sum limit, not a PCLS limit."}},{"i":"4c95d5859ef1","t":"Drawing Pension Benefits","m":0,"q":"What is the main feature of a lifetime annuity bought with a defined contribution pension fund?","o":["It turns the fund into a guaranteed income for life","It pays a variable income that the member can change each year as needed","It returns the whole fund to the estate on death as a tax-free lump sum","It pays an income for a fixed term of up to five years and then stops"],"a":[0],"w":"A lifetime annuity (a secured pension) exchanges the fund, after any tax-free cash, for an income guaranteed to be paid for life. The insurer takes on the investment and longevity risk.","n":{"1":"Varying income at will is a feature of flexi-access drawdown. A conventional lifetime annuity pays a set income and is usually irreversible.","2":"A conventional annuity normally stops on death. Only options such as a guarantee period or value protection pay anything further.","3":"A fixed-term income of up to five years describes a short-term annuity bought from a drawdown fund, not a lifetime annuity."}},{"i":"5a61e0a14214","t":"Drawing Pension Benefits","m":0,"q":"Arthur's defined benefit scheme uses a commutation factor of 12:1. What does this mean?","o":["He can take a lump sum of up to 12 times his annual pension","He gives up £12 a year of pension for each £1 of lump sum taken","He receives £12 of lump sum for each £1 a year of pension given up","His pension is valued at 12 times its annual amount for HMRC tests"],"a":[2],"w":"A commutation factor of 12:1 means the member gives up £1 a year of pension for every £12 of tax-free lump sum taken. So £24,000 of lump sum would cost £2,000 a year of pension.","n":{"0":"The factor is an exchange rate, not a cap. The maximum PCLS is set by the 25% rule (about 6.67 times the residual pension) and the lump sum allowance.","1":"This reverses the factor. At 12:1 the member receives £12 of lump sum per £1 of annual pension given up.","3":"HMRC uses a factor of 20 to value DB pension for the PCLS test (and 16 for the annual allowance), not the scheme's commutation factor."}},{"i":"3aa5b5ff6fc3","t":"Pensions Law & Regulation","m":0,"q":"On divorce, Mark keeps all of his pension and his former wife receives a larger share of the family home of equivalent value. Which option has been used?","o":["Offsetting","A pension sharing order","An attachment order","A financial support direction"],"a":[0],"w":"Offsetting leaves the member's pension intact and compensates the former spouse with other assets of equivalent value, such as a bigger share of the home. It achieves a clean break.","n":{"1":"A pension sharing order would transfer a percentage of Mark's CETV to his former wife; here the pension is untouched.","2":"An attachment (earmarking) order diverts part of Mark's pension to his former wife when he draws it; here she receives no part of the pension.","3":"A financial support direction is a TPR moral hazard power for DB schemes, not a divorce settlement option."}},{"i":"7f0e789a986e","t":"Pensions Law & Regulation","m":0,"q":"Which body regulates work-based pension schemes, such as trust-based occupational schemes, in the UK?","o":["The Financial Ombudsman Service","The Pensions Regulator","The Money and Pensions Service","The Pension Protection Fund"],"a":[1],"w":"The Pensions Regulator (TPR) regulates work-based pension schemes, including trust-based occupational schemes and the workplace aspects of contract-based schemes, and enforces employers' automatic enrolment duties.","n":{"0":"The Financial Ombudsman Service resolves complaints about financial advice and sales; it is not a regulator.","2":"The Money and Pensions Service runs free guidance (MoneyHelper and Pension Wise); it does not regulate schemes.","3":"The PPF pays compensation when an eligible DB scheme's employer fails; it does not regulate schemes."}},{"i":"672a0346f398","t":"Pensions Planning Context","m":0,"q":"In the 2026/27 tax year, how many qualifying years of National Insurance does someone with no NI record before April 2016 need to receive the full new State Pension?","o":["35","44","30","10"],"a":[0],"w":"For someone whose NI record starts after April 2016, 35 qualifying years give the full new State Pension (£241.30 a week in 2026/27). At least 10 years are needed to receive anything, and fewer than 35 give a pro-rata amount.","n":{"1":"44 years was the old basic State Pension requirement for men reaching SPA before April 2010.","2":"30 years was the requirement for a full basic State Pension for people reaching SPA between 2010 and 2016, not the new State Pension.","3":"10 years is the minimum needed to receive any new State Pension, not the number needed for the full rate."}},{"i":"195068a46fcb","t":"HMRC Pensions Tax Regime","m":0,"q":"Grace pays £200 a month net into her personal pension, which operates relief at source. Assuming she is a basic-rate taxpayer, what gross amount is credited to her plan each month in 2026/27?","o":["£200","£240","£250","£280"],"a":[2],"w":"Under relief at source the member pays net of basic rate tax and the provider claims 20% from HMRC. Gross = net ÷ 0.8 = £200 ÷ 0.8 = £250, so £50 is added by HMRC.","n":{"0":"£200 ignores the basic rate relief that the provider claims from HMRC and adds to the plan.","1":"£240 adds 20% of the NET payment (£200 × 1.2). Relief is 20% of the gross figure, so the net must be divided by 0.8.","3":"£280 adds 40% of the net payment. Higher-rate relief is never added to the plan; it is claimed through self-assessment."}},{"i":"7be178635d5d","t":"Pensions Planning Context","m":0,"q":"What is meant by longevity risk in retirement planning?","o":["The risk that inflation erodes fixed income","The risk of outliving retirement savings","The risk of dying before reaching retirement","The risk that investment returns are poor"],"a":[1],"w":"Longevity risk is the risk that a person lives longer than expected and runs out of money. Lifetime annuities, DB pensions and the State Pension transfer it away from the individual; drawdown leaves it with the member.","n":{"0":"Erosion of a fixed income by rising prices is inflation risk, a separate retirement risk.","2":"Dying before retirement is a mortality risk, usually covered by life cover or death benefits, not longevity risk.","3":"Poor investment returns are investment (market) risk, which is different from living longer than planned."}},{"i":"e52e8f16ddc7","t":"Defined Contribution Schemes","m":0,"q":"In a defined contribution (DC) pension scheme, who normally bears the investment risk before the member takes benefits?","o":["The sponsoring employer","The Pension Protection Fund","The member","The scheme trustees"],"a":[2],"w":"In a DC (money purchase) scheme the pot is simply contributions plus investment returns less charges. There is no promised benefit, so if investments perform badly the member ends up with a smaller pot. The member therefore bears the investment risk.","n":{"0":"The employer bears investment risk in a defined benefit scheme, where it must fund the promised pension. In DC its only commitment is to pay the agreed contributions.","1":"The PPF covers eligible defined benefit schemes only. It provides no protection against poor investment returns in DC schemes.","3":"Trustees of a trust-based DC scheme choose the fund range and default fund, but they do not guarantee returns. Poor returns reduce the member's pot, not the trustees' assets."}}],"2":[{"i":"913b35947576","t":"Pensions Planning Context","m":0,"q":"Which body regulates contract-based pensions, such as personal pensions and SIPPs, and the advice given on them?","o":["The Financial Conduct Authority","The Pensions Regulator","The Money and Pensions Service","The Pension Protection Fund"],"a":[0],"w":"The FCA regulates contract-based pension products (personal pensions, group personal pensions, stakeholder and SIPPs) and the firms that advise on them. TPR regulates work-based, mainly trust-based, schemes.","n":{"1":"TPR regulates occupational (trust-based) schemes and employers' automatic enrolment duties, not personal pension contracts and advice.","2":"MaPS delivers free guidance through MoneyHelper and Pension Wise; it does not regulate products or advice.","3":"The PPF pays compensation for underfunded DB schemes of insolvent employers; it is not a regulator."}},{"i":"cd7d8e23563d","t":"HMRC Pensions Tax Regime","m":0,"q":"Which of the following is a tax advantage of saving through a registered pension scheme in the 2026/27 tax year?","o":["All benefits paid at retirement are free of income tax","Contributions can be withdrawn tax-free at any age","Fund growth is free of income tax and capital gains tax","Contributions of any size receive full income tax relief"],"a":[2],"w":"Registered pension schemes enjoy tax-free investment growth: income and gains within the fund are free of income tax and CGT. This is one of the core advantages of the Finance Act 2004 regime, alongside relief on contributions and a tax-free lump sum within allowances.","n":{"0":"Only the pension commencement lump sum (within the lump sum allowance) is tax-free. Pension income is taxed as non-savings income under PAYE.","1":"Benefits generally cannot be taken before normal minimum pension age (55), and any withdrawal beyond the tax-free lump sum is taxable.","3":"Tax relief on personal contributions is limited to the higher of 100% of relevant UK earnings and £3,600 gross, and the annual allowance charge claws back relief on excess savings."}},{"i":"2c38c48ea9de","t":"Pensions Planning Context","m":0,"q":"Which of the following are roles of the UK Government in pension provision?\n1. Providing the State Pension and Pension Credit.\n2. Setting the tax framework for registered schemes.\n3. Guaranteeing investment returns in DC schemes.\n4. Funding free guidance through the Money and Pensions Service.","o":["1 and 4 only","1, 2 and 4 only","2, 3 and 4 only","1, 2 and 3 only"],"a":[1],"w":"The Government provides State benefits (State Pension, Pension Credit), sets the tax framework (relief, tax-free growth, tax-free lump sum), and funds free guidance through MaPS. It does not guarantee DC investment returns: the member bears that risk.","n":{"0":"This leaves out statement 2: setting the tax framework for registered schemes is a key Government role.","2":"Statement 3 is wrong, and statement 1 (State Pension and Pension Credit) is a core Government role that this option leaves out.","3":"Statement 3 is wrong: DC members bear the investment risk, and the Government does not guarantee returns."}},{"i":"af334664de9f","t":"Defined Contribution Schemes","m":0,"q":"Which of the following might a member LOSE by transferring an old personal pension to a new provider?","o":["Their State Pension entitlement","Their annual allowance for the year","Their right to take any tax-free cash","A guaranteed annuity rate"],"a":[3],"w":"Older personal pensions and retirement annuity contracts often carry guaranteed annuity rates (GARs), which can be far above current market rates. A GAR is normally lost when the plan is transferred, so it must be valued before any transfer.","n":{"0":"State Pension entitlement depends on the member's National Insurance record. Transferring a private pension has no effect on it.","1":"A transfer between registered schemes is not a contribution and does not count as pension input, so it does not use or remove the annual allowance.","2":"The new plan will still offer a pension commencement lump sum, normally 25% within the lump sum allowance. Only PROTECTED tax-free cash above 25% is usually lost on an individual transfer."}},{"i":"49902d531d9b","t":"State Pension Schemes","m":0,"q":"Which additional State Pension scheme operated from 1978 until it was replaced in 2002?","o":["State Second Pension","Graduated Retirement Benefit","SERPS","New State Pension"],"a":[2],"w":"SERPS (the State Earnings Related Pension Scheme) ran from 1978 to 2002, when the State Second Pension (S2P) replaced it.","n":{"0":"The State Second Pension replaced SERPS in 2002 and ran until April 2016.","1":"Graduated Retirement Benefit was earned on graduated contributions between 1961 and 1975.","3":"The new State Pension started on 6 April 2016 and replaced both basic and additional State Pension."}},{"i":"e08fd8e1ee5d","t":"HMRC Pensions Tax Regime","m":0,"q":"Which of the following are tax advantages available through a registered pension scheme in 2026/27?\n1. Income tax relief on member contributions within limits.\n2. Freedom from CGT on gains made by the fund.\n3. A tax-free pension commencement lump sum within the member's allowance.\n4. Exemption from income tax on scheme pension payments.","o":["1, 2 and 3 only","2, 3 and 4 only","1, 3 and 4 only","1 and 2 only"],"a":[0],"w":"Statements 1, 2 and 3 are all tax advantages of registered schemes. Statement 4 is wrong: scheme pensions and other pension income are taxed as non-savings income under PAYE.","n":{"1":"This includes statement 4, which is wrong (pension income is taxable), and omits statement 1, relief on contributions.","2":"This includes statement 4, which is wrong, and omits statement 2, the CGT-free growth of the fund.","3":"This omits statement 3: the PCLS is tax-free within the member's available lump sum allowance."}},{"i":"cf01b0de5e26","t":"HMRC Pensions Tax Regime","m":0,"q":"The current tax regime for registered pension schemes took effect on 6 April 2006 ('A-Day'). Which Act introduced it?","o":["Pensions Act 2004","Finance Act 2004","Pension Schemes Act 1993","Finance Act 2024"],"a":[1],"w":"The Finance Act 2004 created the single tax regime for registered pension schemes, in force from A-Day (6 April 2006). It sets out authorised payments, tax relief, allowances and the associated charges.","n":{"0":"The Pensions Act 2004 created The Pensions Regulator and the Pension Protection Fund; it is regulatory law, not the tax regime.","2":"The Pension Schemes Act 1993 consolidated private pensions law (for example preservation and transfer rights), not the tax regime.","3":"The Finance Act 2024 abolished the lifetime allowance from 6 April 2024 and introduced the LSA and LSDBA; it amended the regime rather than creating it."}},{"i":"22128b3465c2","t":"Retirement Planning Aims & Investment","m":0,"q":"What does a lifestyling investment strategy in a DC pension involve?","o":["Switching all funds to cash on joining the scheme","Raising contributions automatically each year","Moving into equities in the years before retirement","Gradually moving into lower-risk assets before retirement"],"a":[3],"w":"Lifestyling automatically and gradually switches the fund from growth assets into lower-risk assets over the final years before the selected retirement date, to reduce the risk of a fall just before benefits are taken.","n":{"0":"Lifestyling keeps growth assets in the early years; holding cash throughout would give poor long-term growth.","1":"Automatic contribution increases are a separate feature, not lifestyling.","2":"This is the reverse of lifestyling, which reduces equity exposure as retirement approaches."}},{"i":"c19cc3ddbfa1","t":"Retirement Planning Aims & Investment","m":0,"q":"Owen's adviser splits his expected retirement spending into essential costs (housing, food, utilities) and discretionary costs (holidays, hobbies). What is the MAIN planning benefit of this split?","o":["The income target no longer needs inflation-proofing","Essential costs can be matched with secure income","It removes the need to get a State Pension forecast","Discretionary costs qualify for extra tax relief"],"a":[1],"w":"A lifestyle budget separates the spending a client cannot do without from spending that can flex. A common approach is to cover essentials with secure income (State Pension, DB pension, annuity) and fund discretionary spending from flexible sources such as drawdown, which can be cut back if markets fall.","n":{"0":"Both essential and discretionary costs rise with inflation, so the target still needs to allow for it.","2":"A State Pension forecast is still needed: it is usually the foundation of the secure income that covers essential costs.","3":"There is no tax relief linked to how retirement spending is classified. Relief depends on contributions, not spending."}},{"i":"32573ee913cc","t":"Pensions Planning Context","m":0,"q":"Which body regulates occupational (trust-based) pension schemes in the UK?","o":["The Pensions Regulator","The Pension Protection Fund","The Financial Conduct Authority","The Money and Pensions Service"],"a":[0],"w":"The Pensions Regulator (TPR) regulates work-based schemes, including trust-based occupational schemes and employers' automatic enrolment duties. The FCA regulates contract-based pensions and advice.","n":{"1":"The PPF is a safety net that pays compensation when an employer with an underfunded DB scheme becomes insolvent; it is not the regulator.","2":"The FCA regulates contract-based pensions (personal pensions, GPPs, SIPPs) and the firms that give advice, not trust-based occupational schemes.","3":"MaPS funds and delivers free money and pensions guidance (MoneyHelper, Pension Wise); it does not regulate schemes."}},{"i":"aeaca70fb3b1","t":"Defined Benefit Schemes","m":0,"q":"What is the minimum proportion of the trustees of an occupational pension scheme (or of the directors of a corporate trustee) that must normally be member-nominated?","o":["One-third","Two-thirds","One-quarter","One-half"],"a":[0],"w":"The Pensions Act 2004 requires at least one-third of trustees (or of the trustee company's directors) to be member-nominated trustees.","n":{"1":"Two-thirds is far above the statutory minimum of one-third.","2":"One-quarter is below the statutory minimum; the requirement is at least one-third.","3":"One-half was proposed in the past but never brought in; the minimum is one-third."}},{"i":"b08ae033573c","t":"Defined Contribution Schemes","m":0,"q":"Which TWO of the following risks are borne by a member of an occupational DC scheme before benefits are taken?\n1. Investment returns are lower than expected.\n2. Inflation erodes the real value of the pot.\n3. The employer must pay deficit repair contributions.\n4. The scheme cannot pay the promised pension if the employer fails.","o":["1 and 2 only","1 and 3 only","2 and 4 only","3 and 4 only"],"a":[0],"w":"In DC the member's pot depends on contributions, returns and charges. Poor returns (statement 1) and inflation reducing what the pot will buy (statement 2) both fall on the member. Statements 3 and 4 describe defined benefit risks: there is no promised pension or deficit in DC.","n":{"1":"Statement 3 is wrong: deficit repair contributions belong to defined benefit funding. A DC scheme has no funding target, so it cannot be in deficit.","2":"Statement 4 is wrong: a DC scheme promises no set pension, so employer failure cannot leave a promised pension unpaid. The pot belongs to the member.","3":"Both statements describe defined benefit risks, which fall on the sponsoring employer rather than on a DC member."}},{"i":"72ab2b754b96","t":"Defined Benefit Schemes","m":0,"q":"What is the main reason many private sector DB schemes have closed to new members or to future accrual?","o":["A legal ban on new DB schemes from April 2016","Rising, volatile funding cost for the employer","DB schemes cannot be used for automatic enrolment","HMRC removed tax relief on DB contributions"],"a":[1],"w":"Because the employer bears investment, longevity and inflation risk, the cost of DB provision has risen and become unpredictable (longer life expectancy, low bond yields, regulation). Most private sector employers have closed DB schemes and moved to DC.","n":{"0":"There is no legal ban on new DB schemes; April 2016 was the end of contracting out, not of DB provision.","2":"A DB scheme can be a qualifying scheme for automatic enrolment if it meets the quality test.","3":"DB contributions still receive tax relief within the normal rules (subject to the annual allowance)."}},{"i":"6b40da0971e2","t":"Retirement Planning Aims & Investment","m":0,"q":"Which of the following can a SIPP normally hold without triggering a tax charge?","o":["A case of fine wine","Commercial property","A classic car","A buy-to-let flat"],"a":[1],"w":"SIPPs can hold a wide range of investments, including shares, funds, gilts, cash and commercial property. Residential property and tangible moveable property (art, wine, cars) are taxable property and trigger unauthorised payment charges.","n":{"0":"Wine is tangible moveable property, which triggers tax charges.","2":"A car is tangible moveable property, which triggers tax charges.","3":"Residential property is taxable property for a member-directed scheme and triggers unauthorised payment charges."}},{"i":"541b16f1fa53","t":"Defined Contribution Schemes","m":0,"q":"Which statement about defined contribution pension provision is CORRECT?","o":["The pension is calculated from salary and years of service","Benefits are protected by the PPF if the employer becomes insolvent","The employer must make up any shortfall in investment returns","The final benefit depends on contributions, returns and charges"],"a":[3],"w":"A DC pot is built from contributions plus investment returns less charges. The benefits it buys depend on the size of the pot at the time and, if an annuity is bought, on annuity rates then.","n":{"0":"Salary and service determine benefits in a defined benefit scheme, either final salary or career average.","1":"The PPF protects eligible defined benefit schemes only. DC assets are ring-fenced in trust or held by the provider, so they are not lost if the employer fails.","2":"A DC employer's commitment ends with the agreed contribution. It does not guarantee investment returns."}},{"i":"f544977e3429","t":"State Pension Schemes","m":0,"q":"In the 2026/27 tax year, how much is the full weekly new State Pension?","o":["£230.25 a week","£184.90 a week","£238.00 a week","£241.30 a week"],"a":[3],"w":"The full new State Pension rose by 4.8% (the triple lock, driven by earnings growth) from £230.25 to £241.30 a week on 6 April 2026, which is £12,547.60 a year.","n":{"0":"£230.25 was the full new State Pension in 2025/26, before the April 2026 increase.","1":"£184.90 is the 2026/27 full basic State Pension (Category A/B) under the old rules.","2":"£238.00 is the Pension Credit standard minimum guarantee for a single person in 2026/27."}},{"i":"d3b1ac5f8078","t":"State Pension Schemes","m":0,"q":"Under the Pensions Act 2014, what State Pension age applies to someone born on or after 6 March 1961?","o":["67","66","65","68"],"a":[0],"w":"The Pensions Act 2014 raises State Pension age from 66 to 67 between 2026 and 2028. Anyone born on or after 6 March 1961 reaches SPA at 67.","n":{"1":"66 applies to people born before 6 April 1960; those born between 6 April 1960 and 5 March 1961 get 66 plus some months.","2":"65 was the old SPA for men and has not applied to anyone born in 1961.","3":"68 applies, under the Pensions Act 2007 timetable, to people born on or after 6 April 1978."}},{"i":"2baefda959ca","t":"State Pension Schemes","m":0,"q":"What is the minimum number of qualifying years a person needs to receive any new State Pension?","o":["35 years","5 years","30 years","10 years"],"a":[3],"w":"Under the new State Pension rules a person needs at least 10 qualifying years on their National Insurance record to receive anything. Below 10 years, nothing is paid.","n":{"0":"35 qualifying years is normally needed for the FULL new State Pension, not the minimum to receive some.","1":"Five years is not the threshold; a person with 5 qualifying years receives no new State Pension at all.","2":"30 qualifying years was the requirement for a full basic State Pension for people reaching SPA from 6 April 2010 to 5 April 2016, not the nSP minimum."}},{"i":"952d6be2a544","t":"Retirement Planning Aims & Investment","m":0,"q":"When quantifying a client's retirement aims, which of the following should normally be established?\n1. The desired retirement age.\n2. A State Pension forecast.\n3. Capital needs such as debt repayment or planned gifts.\n4. A guaranteed growth rate for the client's pension funds.","o":["1, 3 and 4 only","2, 3 and 4 only","1, 2 and 3 only","1 and 2 only"],"a":[2],"w":"Quantifying aims covers the desired retirement age, the target income, existing provision (including a State Pension forecast) and capital needs. Investment growth is an assumption, never a guarantee, so statement 4 is wrong.","n":{"0":"This includes statement 4, which is wrong, and omits the State Pension forecast, a key part of existing provision.","1":"This includes statement 4, which is wrong: growth on investment funds cannot be guaranteed, and it omits the retirement age.","3":"This omits statement 3. Capital needs at retirement, such as clearing debt or gifting to children, must be quantified as well as income needs."}},{"i":"8af5295eb3aa","t":"Defined Benefit Schemes","m":0,"q":"In a defined benefit (DB) occupational pension scheme, who normally bears the investment risk?","o":["The investment manager","The sponsoring employer","The individual member","The Pension Protection Fund"],"a":[1],"w":"A DB scheme promises a pension worked out from service and pay. If investments underperform, the sponsoring employer must pay more to meet that promise, so the employer bears the investment risk (and also longevity and inflation risk).","n":{"0":"The investment manager is paid to manage the assets but does not guarantee returns or meet any shortfall.","2":"The member bears investment risk in a DC scheme, not a DB scheme, because a DB pension is set by a formula rather than by fund growth.","3":"The PPF only pays compensation if the employer becomes insolvent and the scheme is underfunded; it does not bear day-to-day investment risk."}},{"i":"0577d702297a","t":"Drawing Pension Benefits","m":0,"q":"How is income tax normally collected on the State Pension in the 2026/27 tax year?","o":["It is paid net of basic rate tax deducted at source by DWP","It is paid gross; tax is collected via PAYE on other income","It is paid net, with a 20% flat rate taken by the Pension Service","It is paid gross and is exempt from income tax in all cases"],"a":[1],"w":"The State Pension is taxable but paid gross. HMRC usually collects the tax by adjusting the PAYE tax code on other income such as an occupational pension or salary, or by simple assessment where there is no PAYE source.","n":{"0":"DWP does not deduct tax. The State Pension is always paid gross.","2":"No tax is deducted at source by the Pension Service. Tax is collected through PAYE on other income or by simple assessment.","3":"The State Pension is taxable income; it simply uses up part of the personal allowance."}},{"i":"4ed122ef78c2","t":"Defined Benefit Schemes","m":0,"q":"What is the minimum period of qualifying service after which a leaver from a DB occupational scheme must be given preserved (deferred) benefits rather than only a refund?","o":["30 days","3 months","2 years","1 year"],"a":[2],"w":"Under the preservation rules a member of a DB scheme with 2 or more years' qualifying service must be given preserved benefits. With less than 2 years the scheme may pay a refund of the member's own contributions instead.","n":{"0":"30 days is the vesting period for occupational DC schemes (since 1 October 2015), not DB schemes.","1":"3 months is not the DB preservation threshold; the DB test is 2 years' qualifying service.","3":"1 year is too short; DB preservation applies after 2 years' qualifying service."}},{"i":"ae1aaf2e4ab2","t":"Drawing Pension Benefits","m":0,"q":"Joan reaches State Pension age next month. Which statement about how her State Pension starts is CORRECT?","o":["She must claim it; a late claim can be backdated 12 months","It starts automatically on her State Pension age with no claim","She must claim it before her State Pension age or lose it entirely","She must claim it, and a late claim cannot be backdated at all"],"a":[0],"w":"The State Pension is not paid automatically: it must be claimed. If Joan claims late, the claim can be backdated by up to 12 months. If she does not claim at all, her State Pension is treated as deferred.","n":{"1":"There is no automatic payment. Joan must claim; until she does, her pension is deferred.","2":"Entitlement is not lost by claiming late. An unclaimed State Pension is deferred, and claims can be backdated up to 12 months.","3":"A late claim can be backdated by up to 12 months, so it is wrong to say no backdating is possible."}},{"i":"aba426e4f6db","t":"Pensions Law & Regulation","m":0,"q":"When exercising its defined benefit funding functions, which objective must The Pensions Regulator weigh alongside protecting members?","o":["Maximising the long-term investment return on scheme assets","Minimising adverse impact on the employer's sustainable growth","Making sure every scheme reaches buyout funding within 10 years","Keeping the PPF levy at zero for every conventional DB scheme"],"a":[1],"w":"For DB funding, TPR has an objective to minimise any adverse impact on the sustainable growth of the employer, so it must balance members' security against the sponsor's ability to invest and grow.","n":{"0":"TPR does not have an objective to maximise investment returns; investment decisions belong to the trustees.","2":"There is no statutory requirement for all schemes to reach buyout funding within a fixed 10-year period.","3":"The PPF levy is set by the PPF board, not by a TPR statutory objective."}},{"i":"7a850086e04f","t":"Pensions Planning Context","m":0,"q":"Which statement about the Government's role in UK pension provision is CORRECT?","o":["It guarantees the value of every personal pension fund","It compels workplace saving through automatic enrolment","It sets the investment strategy of occupational schemes","It pays the employer contributions for low earners"],"a":[1],"w":"Through the Pensions Act 2008 the Government requires employers to automatically enrol eligible jobholders into a qualifying scheme (staging began in 2012). Its other roles include the State Pension, the tax framework, regulation, guidance and safety nets.","n":{"0":"DC personal pension values depend on investment returns; the Government gives no guarantee (the FSCS protects only against firm failure).","2":"Trustees set an occupational scheme's investment strategy (in a Statement of Investment Principles), not the Government.","3":"Employers pay employer contributions under automatic enrolment; the Government adds tax relief, not the employer's share."}},{"i":"6b41d7695ad5","t":"State Pension Schemes","m":0,"q":"In the 2026/27 tax year, what is the Pension Credit standard minimum guarantee for a single person?","o":["£241.30 a week","£363.25 a week","£238.00 a week","£208.07 a week"],"a":[2],"w":"Guarantee credit tops weekly income up to the standard minimum guarantee, which in 2026/27 is £238.00 a week for a single person and £363.25 for a couple.","n":{"0":"£241.30 is the full new State Pension, not the Pension Credit minimum guarantee.","1":"£363.25 is the standard minimum guarantee for a couple, not a single person.","3":"£208.07 is the savings credit threshold for a single person, not the minimum guarantee."}},{"i":"9eac954e0f6d","t":"Drawing Pension Benefits","m":0,"q":"In the 2026/27 tax year, Ravi, aged 62, designates £100,000 of his uncrystallised personal pension into flexi-access drawdown and takes the maximum tax-free cash. What is the position immediately afterwards?","o":["£33,333 tax-free cash paid and £66,667 left invested in drawdown","£100,000 left invested, with tax-free cash only payable at age 75","£25,000 tax-free cash paid and £75,000 paid out as taxable income","£25,000 tax-free cash paid and £75,000 left invested in drawdown"],"a":[3],"w":"On designation to flexi-access drawdown, up to 25% of the amount designated can be paid as a pension commencement lump sum (within the lump sum allowance). So £25,000 is paid tax-free and £75,000 stays invested in the drawdown fund, from which taxable income can be taken later.","n":{"0":"The PCLS is 25% of the amount designated (£25,000), not one-third of it.","1":"Tax-free cash is paid in connection with the designation, not deferred to 75. It must normally be taken before age 75, not at 75.","2":"The remaining £75,000 stays invested. Income is only paid if and when Ravi chooses to withdraw it."}},{"i":"7d1e90e34cfc","t":"HMRC Pensions Tax Regime","m":0,"q":"In the 2026/27 tax year, what is the maximum gross personal contribution on which Leo, aged 40, who has no earnings at all, can receive tax relief?","o":["£10,000","£60,000","£2,880","£3,600"],"a":[3],"w":"Personal contributions receive relief up to the higher of 100% of relevant UK earnings and £3,600 gross. With no earnings, Leo's limit is £3,600 gross, which he pays as £2,880 net under relief at source.","n":{"0":"£10,000 is the money purchase annual allowance, which applies only after flexible access. It is not a relief limit.","1":"£60,000 is the standard annual allowance. It does not set the relief limit for personal contributions, which depends on earnings.","2":"£2,880 is the NET payment that grosses up to £3,600 once 20% basic rate relief is added; it is not the gross limit."}}]}
+{
+"1": [
+{
+"i": "12d82fd924d5",
+"t": "State Pension Schemes",
+"m": 0,
+"q": "The modern UK State Pension is often traced to one landmark reform. In which year did a flat-rate contributory basic State Pension, funded through National Insurance, first come into payment?",
+"o": [
+"1961",
+"1978",
+"1908",
+"1948"
+],
+"a": [
+3
+],
+"w": "The flat-rate contributory basic State Pension, paid for through National Insurance, began in 1948, implementing the Beveridge Report's contributory principle.",
+"n": {
+"2": "1908 saw the first old age pension, but it was non-contributory and means-tested, not part of the National Insurance scheme.",
+"0": "1961 is when Graduated Retirement Benefit began, an earnings-related addition built on graduated contributions, not the start of the basic pension.",
+"1": "1978 is when SERPS, the additional earnings-related State Pension, began, decades after the basic pension was in payment."
+}
+},
+{
+"i": "f91a840e0426",
+"t": "Drawing Pension Benefits",
+"m": 0,
+"q": "Priya reached State Pension age several months ago but, being busy, has only now got round to claiming her new State Pension. In 2026/27, what is the longest period for which her claim can normally be backdated?",
+"o": [
+"Up to 3 months",
+"Up to 24 months",
+"Up to 6 months",
+"Up to 12 months"
+],
+"a": [
+3
+],
+"w": "A State Pension claim can be backdated by up to 12 months. Any unclaimed period before that 12-month window is instead treated as deferral, which increases the pension rather than being paid as arrears.",
+"n": {
+"0": "3 months is too short; backdating of a State Pension claim runs to 12 months.",
+"2": "6 months is too short; the backdating limit is 12 months.",
+"1": "There is no 24-month backdating; anything earlier than 12 months counts as deferral, not arrears."
+}
+},
+{
+"i": "117b7af28895",
+"t": "Defined Benefit Schemes",
+"m": 0,
+"q": "Rhys retires with 30 years' pensionable service in a final salary scheme that has an accrual rate of 1/60th. His final pensionable salary is £45,000. Before any commutation for cash, what is his annual pension at normal pension age?",
+"o": [
+"£22,500",
+"£13,500",
+"£30,000",
+"£16,875"
+],
+"a": [
+0
+],
+"w": "Pension = accrual rate x pensionable service x final pensionable salary = 1/60 x 30 x £45,000 = £22,500 a year.",
+"n": {
+"1": "£13,500 applies a 1/100th accrual (1% a year), not the scheme's 1/60th rate.",
+"3": "£16,875 uses a 1/80th accrual (30/80 x £45,000); this scheme accrues at 1/60th.",
+"2": "£30,000 is two-thirds of salary, which 1/60ths only reach after 40 years' service, not 30."
+}
+},
+{
+"i": "1d45302f32be",
+"t": "Retirement Planning Aims & Investment",
+"m": 0,
+"q": "An adviser sets out a client's target retirement income next to their State Pension forecast, deferred DB pension and existing DC pots. What is the MAIN purpose of putting these two figures side by side?",
+"o": [
+"To decide the client's State Pension age",
+"To identify the shortfall to be funded",
+"To calculate the annual allowance available",
+"To set the client's attitude to risk"
+],
+"a": [
+1
+],
+"w": "Quantifying aims means comparing a target income with existing provision to find the shortfall. The size of that gap, and the years available to close it, then drive how much more must be saved and at what level of risk.",
+"n": {
+"2": "The annual allowance limits tax-relieved saving each year; it is not derived from comparing target income with provision.",
+"0": "State Pension age is fixed by legislation from date of birth. It is an input to the plan, not a result of the comparison.",
+"3": "Attitude to risk is established separately through questioning and profiling, not read off the income gap."
+}
+},
+{
+"i": "78da8e9a95ee",
+"t": "Pensions Law & Regulation",
+"m": 0,
+"q": "The directors of Brightline Ltd deliberately stripped valuable assets out of the company that sponsors its underfunded DB scheme, weakening the scheme's security. Which TPR moral-hazard power is designed to require a person involved to pay a specified sum INTO the scheme?",
+"o": [
+"A financial support direction",
+"An improvement notice",
+"A contribution notice",
+"A freezing order"
+],
+"a": [
+2
+],
+"w": "A contribution notice lets TPR require a person involved in an act (or deliberate failure) that materially detriments a DB scheme, such as asset-stripping the sponsor, to pay a specified sum into the scheme.",
+"n": {
+"0": "A financial support direction is the other moral-hazard power, but it requires ongoing financial support to be put in place (typically by an associated or group employer), not a one-off specified payment for a detrimental act.",
+"3": "A freezing order only pauses benefit accrual or a wind-up while TPR investigates; it demands no payment into the scheme.",
+"1": "An improvement notice directs someone to remedy a breach of pensions law; it does not require money to be paid into the scheme."
+}
+},
+{
+"i": "9e1275c61f37",
+"t": "Pensions Law & Regulation",
+"m": 0,
+"q": "A worker is automatically enrolled on the statutory minimum in 2026/27. The total contribution is 8% of qualifying earnings. How is that 8% normally split between employer and worker?",
+"o": [
+"Employer 3%, worker 5% including tax relief",
+"Employer 5%, worker 3% including tax relief",
+"Employer 8%, with nothing from the worker",
+"Employer 4%, worker 4% including tax relief"
+],
+"a": [
+0
+],
+"w": "The statutory minimum is 8% of qualifying earnings: the employer must pay at least 3% and the worker pays the balance of 5%, which includes the basic rate tax relief added to the worker's contribution.",
+"n": {
+"3": "An equal 4%/4% split is not the statutory minimum; 4% is broadly the worker's NET share before tax relief grosses it up to 5%.",
+"1": "This reverses the split: the employer minimum is 3%, not 5%.",
+"2": "An employer may volunteer to pay the whole 8%, but the statutory minimum only requires 3% from the employer."
+}
+},
+{
+"i": "0a28b3900f55",
+"t": "Retirement Planning Aims & Investment",
+"m": 0,
+"q": "A client with no cash savings and an expensive, unpaid credit card balance asks his adviser whether he should start paying extra into his pension. Following the normal order of financial priorities, which should he address FIRST?",
+"o": [
+"Buying a lifetime annuity",
+"Paying additional voluntary contributions",
+"Building an emergency cash fund",
+"Opening a SIPP"
+],
+"a": [
+2
+],
+"w": "Pension money is locked away until minimum pension age, so an accessible emergency fund (and clearing expensive debt and arranging protection) normally comes before extra retirement saving; otherwise an unexpected bill forces high-cost borrowing.",
+"n": {
+"0": "An annuity is a way of drawing retirement income, not a priority to deal with before saving.",
+"3": "A SIPP is itself a retirement-saving wrapper, so opening one is the extra saving, not a step that precedes it.",
+"1": "AVCs are additional retirement saving; an emergency fund and clearing expensive debt normally take priority over them."
+}
+},
+{
+"i": "3c2c585cf3d7",
+"t": "Defined Contribution Schemes",
+"m": 0,
+"q": "Amir dies in December 2026 aged 62 with an uncrystallised DC pot of £150,000 and his full lump sum and death benefit allowance intact. The scheme pays the pot as a lump sum to his daughter 8 months after being told of his death. How is that payment treated for income tax?",
+"o": [
+"It is paid free of income tax",
+"It is subject to a 45% special tax charge",
+"It is taxed at Amir's own marginal rate",
+"It is taxed at the daughter's marginal rate"
+],
+"a": [
+0
+],
+"w": "Death was before age 75 and the lump sum was paid within 2 years of the scheme being notified. At £150,000 it is well within Amir's available lump sum and death benefit allowance, so it is paid free of income tax.",
+"n": {
+"1": "The 45% special charge applies to a lump sum where the member died at or after 75 and it is paid to a non-individual such as a trust, not to an individual after a pre-75 death.",
+"2": "Lump sum death benefits are never taxed at the deceased member's rate; any tax falls on the recipient or is a special charge.",
+"3": "The recipient's marginal rate applies where the member died at or after 75, or where payment falls outside the 2-year window. Neither applies here."
+}
+},
+{
+"i": "484e1d679947",
+"t": "Pensions Planning Context",
+"m": 0,
+"q": "Beatrice's pension at retirement will be worked out as 1/80th of her final pensionable salary for each year of service with her employer. Which type of scheme does she belong to?",
+"o": [
+"Stakeholder pension",
+"Defined contribution scheme",
+"Defined benefit scheme",
+"Group personal pension"
+],
+"a": [
+2
+],
+"w": "A benefit set by a formula based on pensionable pay and service (here 1/80th of final salary per year) is a defined benefit promise. The employer bears the investment and longevity risk of funding it.",
+"n": {
+"1": "A defined contribution benefit comes from the member's own pot (contributions plus returns less charges), not a pay-and-service formula.",
+"3": "A group personal pension is a bundle of individual DC contracts, so the benefit depends on fund value, not final salary and service.",
+"0": "A stakeholder pension is a charge-capped DC personal pension; its benefit depends on the pot, not a salary formula."
+}
+},
+{
+"i": "c7e13f39592b",
+"t": "Defined Contribution Schemes",
+"m": 0,
+"q": "A low earner wants a pension he can start with small amounts and leave or move without penalty. His adviser recommends a stakeholder pension. Which of the following correctly describes a feature he can rely on?",
+"o": [
+"Benefits can be taken from age 50 without penalty",
+"Contributions must be at least £100 a month",
+"Members are guaranteed a pension of a set amount",
+"Charges are capped and there are no exit penalties"
+],
+"a": [
+3
+],
+"w": "Stakeholder pensions must meet minimum standards: a capped annual charge, no exit or transfer penalties, a default fund, and a low minimum contribution (no more than £20). That makes them suitable for small, flexible saving.",
+"n": {
+"0": "Normal minimum pension age is 55 in 2026/27 (rising to 57 from 6 April 2028); access at 50 is not available without ill-health or a protected pension age.",
+"1": "The maximum minimum contribution a provider can require is no more than £20, not £100 a month.",
+"2": "A stakeholder pension is a DC arrangement, so the benefit depends on the pot built up; no set amount is guaranteed."
+}
+},
+{
+"i": "a3977eaa3647",
+"t": "Pensions Law & Regulation",
+"m": 0,
+"q": "An employer that sponsors a salary-related occupational scheme becomes insolvent while the scheme is underfunded. Which type of scheme is the Pension Protection Fund designed to protect in this situation?",
+"o": [
+"Individual personal and stakeholder pensions",
+"Unfunded public sector salary-related schemes",
+"Defined contribution occupational schemes",
+"Eligible private sector defined benefit schemes"
+],
+"a": [
+3
+],
+"w": "The PPF protects members of eligible private sector defined benefit schemes where the sponsoring employer suffers an insolvency event and the scheme cannot secure at least PPF-level benefits.",
+"n": {
+"2": "DC schemes promise no benefit to underwrite; the member's pot is ring-fenced, so the PPF does not cover them.",
+"0": "Personal and stakeholder pensions are DC contracts; any protection comes from the FSCS, not the PPF.",
+"1": "Unfunded public sector schemes are backed by the government and sit outside the PPF."
+}
+},
+{
+"i": "9d8bda34b489",
+"t": "Defined Benefit Schemes",
+"m": 0,
+"q": "The actuary of a contributory final salary scheme reports a funding shortfall. Which statement correctly describes how the cost of the promised benefits is met?",
+"o": [
+"The member's pension depends mainly on fund growth",
+"The pension is fixed by annuity rates at retirement",
+"The member's contribution rate rises if the fund falls",
+"The employer meets the balance of the cost of benefits"
+],
+"a": [
+3
+],
+"w": "In a DB scheme the member (if it is contributory) pays a fixed rate set by the rules and the employer pays the balance of the cost as advised by the actuary, so the employer bears the funding risk of any shortfall.",
+"n": {
+"2": "Member contributions are normally a fixed percentage set by the rules; a shortfall is met by the employer, not by raising the member's rate.",
+"0": "A pension driven mainly by fund growth describes a DC scheme; a DB pension is set by a service-and-pay formula.",
+"1": "Annuity rates determine income from a DC pot at retirement; a DB pension is set by the scheme formula."
+}
+},
+{
+"i": "f761639179e8",
+"t": "Defined Contribution Schemes",
+"m": 0,
+"q": "Dana's DC pot was worth £80,000 at the start of the year. During the year contributions totalled £6,000, investment growth was £5,600 and charges taken from the fund were £700. What was the pot worth at the end of the year?",
+"o": [
+"£85,600",
+"£92,300",
+"£91,600",
+"£90,900"
+],
+"a": [
+3
+],
+"w": "DC pot = opening value + contributions + growth - charges = £80,000 + £6,000 + £5,600 - £700 = £90,900.",
+"n": {
+"0": "£85,600 leaves out the £6,000 of contributions and only adds the growth.",
+"2": "£91,600 ignores the £700 of charges, which are deducted from the fund.",
+"1": "£92,300 adds the £700 of charges instead of deducting them."
+}
+},
+{
+"i": "342aaebf09c7",
+"t": "Retirement Planning Aims & Investment",
+"m": 0,
+"q": "Margaret, 58, wants a gross retirement income of £32,000 a year in today's terms from age 67. She expects the full new State Pension (£241.30 a week in 2026/27) plus a DB pension of £9,000 a year. Ignoring inflation, what annual shortfall must her other savings provide?",
+"o": [
+"£19,452.40",
+"£23,000.00",
+"£10,452.40",
+"£13,385.20"
+],
+"a": [
+2
+],
+"w": "Full new State Pension = £241.30 x 52 = £12,547.60 a year. Existing provision = £12,547.60 + £9,000 = £21,547.60. Shortfall = £32,000 - £21,547.60 = £10,452.40 a year.",
+"n": {
+"3": "£13,385.20 uses the basic State Pension of £184.90 a week (£9,614.80 a year); Margaret qualifies for the new State Pension of £241.30 a week.",
+"0": "£19,452.40 deducts the State Pension but forgets the £9,000 DB pension, which is part of her provision.",
+"1": "£23,000.00 deducts only the DB pension and ignores the £12,547.60 State Pension."
+}
+},
+{
+"i": "42bb0b88e463",
+"t": "Defined Benefit Schemes",
+"m": 0,
+"q": "Marcus, 45, is an active member of his employer's DB scheme; his partner is building a DC pot. At retirement, which risk does Marcus mainly AVOID as a DB member that his partner must bear?",
+"o": [
+"Changes to income tax rates in retirement",
+"Insolvency of the sponsoring employer",
+"Poor annuity rates when he retires",
+"Pension sharing on a future divorce"
+],
+"a": [
+2
+],
+"w": "A DB pension is a promised income, so Marcus need not convert a fund into income and is not exposed to annuity rates. His partner must turn her DC pot into income, so poor annuity rates would cut her pension.",
+"n": {
+"0": "Both will be taxed on pension income, so both are exposed to future tax changes.",
+"1": "Employer insolvency is a risk DB members DO bear; if the scheme is underfunded, PPF compensation can be below full benefits.",
+"3": "Pension sharing on divorce can apply to DB and DC rights alike, so it is not avoided by DB membership."
+}
+},
+{
+"i": "0c7ba2d42de0",
+"t": "State Pension Schemes",
+"m": 0,
+"q": "A client's pension record shows an additional State Pension entitlement labelled 'S2P'. Which statement about the State Second Pension is CORRECT?",
+"o": [
+"It replaced SERPS in 2002 and ended in April 2016",
+"It was a flat-rate pension that could not be contracted out",
+"It ran from 1961 to 1975 on graduated contributions",
+"It replaced the basic pension in 2002 and ended in 2012"
+],
+"a": [
+0
+],
+"w": "S2P was the earnings-related additional State Pension that replaced SERPS in 2002 and ran until the new State Pension began on 6 April 2016. Members of qualifying schemes could contract out of it.",
+"n": {
+"2": "1961 to 1975 describes Graduated Retirement Benefit, not S2P.",
+"3": "S2P sat on top of the basic State Pension rather than replacing it, and it ended in 2016; 2012 is when DC contracting out ended.",
+"1": "S2P was additional earnings-related pension, and schemes could contract out of it until April 2016."
+}
+},
+{
+"i": "7725356c2b67",
+"t": "Pensions Law & Regulation",
+"m": 0,
+"q": "A trainee lists The Pensions Regulator's statutory objectives for a compliance note. Which of the following should NOT be on the list because it is not a TPR objective?",
+"o": [
+"Reducing the risk of claims on the Pension Protection Fund",
+"Protecting the benefits of members of work-based schemes",
+"Maximising employer compliance with automatic enrolment",
+"Approving the suitability of individual pension advice"
+],
+"a": [
+3
+],
+"w": "TPR's objectives include protecting members' benefits in work-based schemes, promoting good administration, reducing PPF claims, maximising AE compliance and minimising adverse impact on employers' sustainable growth. The suitability of individual advice is an FCA matter.",
+"n": {
+"2": "Maximising employer compliance with automatic enrolment was added as a TPR objective by the Pensions Act 2008.",
+"1": "Protecting members' benefits in work-based schemes is a core TPR objective.",
+"0": "Reducing the risk of situations leading to PPF compensation claims is a TPR objective."
+}
+},
+{
+"i": "28c184bd2b7e",
+"t": "HMRC Pensions Tax Regime",
+"m": 0,
+"q": "A client wants to pay a very large one-off sum into his registered pension, far more than he earns this year. Which statement about what the scheme may accept, and the tax position, is CORRECT for 2026/27?",
+"o": [
+"Contributions are capped at 100% of relevant UK earnings",
+"Contributions are capped at the £60,000 annual allowance",
+"Contributions above £3,600 gross are refused by schemes",
+"There is no limit on contributions, only on tax relief"
+],
+"a": [
+3
+],
+"w": "A member can contribute any amount to a registered scheme. What is limited is the tax relief (100% of relevant UK earnings, or £3,600 gross) and, via the annual allowance charge, the tax-advantaged amount saved each year.",
+"n": {
+"2": "£3,600 gross is the minimum relief limit for low or non-earners, not a ceiling on what a scheme will accept.",
+"0": "100% of relevant UK earnings limits the tax RELIEF on personal contributions; a member may still pay more without relief.",
+"1": "The annual allowance is not a contribution cap; contributions above it are allowed but the excess triggers the annual allowance charge."
+}
+},
+{
+"i": "3ea035ae7ed1",
+"t": "Drawing Pension Benefits",
+"m": 0,
+"q": "Colin is past State Pension age and still works as an employee earning £45,000 a year. He has started his new State Pension. In 2026/27, which statement about his National Insurance and the tax on his State Pension is CORRECT?",
+"o": [
+"He pays no employee NICs, and his State Pension is tax-free",
+"He pays employee NICs on his salary and on his State Pension",
+"He pays no employee NICs, but his State Pension is taxable",
+"He still pays employee NICs, and his State Pension is tax-free"
+],
+"a": [
+2
+],
+"w": "Employees stop paying primary Class 1 NICs once past State Pension age (the employer still pays). The State Pension is taxable income, paid gross, with the tax normally collected through Colin's PAYE code on his salary.",
+"n": {
+"1": "NICs are never charged on the State Pension, and employee NICs stop at State Pension age.",
+"0": "Employee NICs do stop, but the State Pension is taxable, not tax-free.",
+"3": "Employee NICs stop at State Pension age, and the State Pension is taxable income even though paid gross."
+}
+},
+{
+"i": "798f4125f711",
+"t": "HMRC Pensions Tax Regime",
+"m": 0,
+"q": "Nathan, 60, crystallises his whole £100,000 DC fund in 2026/27 into drawdown, having never taken benefits and with his full lump sum allowance available. What is the maximum pension commencement lump sum he can take?",
+"o": [
+"£10,000",
+"£75,000",
+"£33,333",
+"£25,000"
+],
+"a": [
+3
+],
+"w": "A PCLS is normally up to 25% of the amount crystallised, capped by the available lump sum allowance (£268,275). 25% x £100,000 = £25,000, well within that allowance.",
+"n": {
+"0": "£10,000 is the small pots lump sum limit, not a PCLS limit.",
+"2": "£33,333 is one-third of the fund; the PCLS is a quarter of the amount crystallised, not a third.",
+"1": "£75,000 is the 75% designated to drawdown, not the tax-free lump sum."
+}
+},
+{
+"i": "4c95d5859ef1",
+"t": "Drawing Pension Benefits",
+"m": 0,
+"q": "Sunita wants certainty that her pension income will continue for as long as she lives, whatever happens to markets. She uses her DC fund, after tax-free cash, to buy a conventional lifetime annuity. What has she secured?",
+"o": [
+"The return of the whole fund to her estate as tax-free cash on death",
+"A variable income she can change each year as she needs",
+"A guaranteed income payable for the rest of her life",
+"An income for a fixed term of up to five years that then stops"
+],
+"a": [
+2
+],
+"w": "A conventional lifetime annuity exchanges the fund (after any tax-free cash) for an income guaranteed for life. The insurer takes on the investment and longevity risk.",
+"n": {
+"3": "A fixed term of up to five years describes a short-term annuity bought from a drawdown fund, not a lifetime annuity.",
+"1": "Varying income at will is a feature of flexi-access drawdown; a conventional lifetime annuity pays a set income and is usually irreversible.",
+"0": "A conventional annuity normally stops on death; only options such as a guarantee period or value protection pay anything further."
+}
+},
+{
+"i": "5a61e0a14214",
+"t": "Drawing Pension Benefits",
+"m": 0,
+"q": "Arthur is deciding how much tax-free cash to take from his DB scheme, which uses a commutation factor of 12:1. What does a 12:1 factor mean for him?",
+"o": [
+"He gives up £12 a year of pension for each £1 of lump sum taken",
+"His pension is valued at 12 times its annual amount for HMRC tests",
+"He receives £12 of lump sum for each £1 a year of pension given up",
+"He can take a lump sum of up to 12 times his annual pension"
+],
+"a": [
+2
+],
+"w": "A 12:1 commutation factor means £12 of tax-free lump sum for every £1 a year of pension surrendered. So giving up £2,000 a year of pension would yield £24,000 of cash.",
+"n": {
+"3": "The factor is an exchange rate, not a cap; the maximum PCLS is set by the 25% rule and the lump sum allowance.",
+"0": "This reverses the factor; at 12:1 the member receives £12 of cash per £1 a year of pension given up.",
+"1": "HMRC values a DB pension at 20:1 for the lump sum (PCLS) test, not the scheme's commutation factor."
+}
+},
+{
+"i": "3aa5b5ff6fc3",
+"t": "Pensions Law & Regulation",
+"m": 0,
+"q": "On divorce, Mark keeps his entire pension and, to balance the settlement, his former wife takes a larger share of the family home of equivalent value. Which approach has been used?",
+"o": [
+"A financial support direction",
+"A pension sharing order",
+"Offsetting",
+"An attachment order"
+],
+"a": [
+2
+],
+"w": "Offsetting leaves the member's pension intact and compensates the former spouse with other assets of equivalent value, such as a bigger share of the home, allowing a clean break.",
+"n": {
+"3": "An attachment (earmarking) order diverts part of the pension to the former spouse when it is drawn; here she receives none of the pension.",
+"0": "A financial support direction is a TPR moral-hazard power for DB schemes, not a divorce settlement option.",
+"1": "A pension sharing order would transfer a percentage of Mark's CETV to his former wife; here his pension is untouched."
+}
+},
+{
+"i": "7f0e789a986e",
+"t": "Pensions Law & Regulation",
+"m": 0,
+"q": "Trustees of a trust-based occupational scheme want to know which body oversees their scheme's funding, administration and compliance. Which body is it?",
+"o": [
+"The Pension Protection Fund",
+"The Financial Ombudsman Service",
+"The Money and Pensions Service",
+"The Pensions Regulator"
+],
+"a": [
+3
+],
+"w": "The Pensions Regulator regulates work-based schemes, including trust-based occupational schemes and the workplace aspects of contract-based schemes, and enforces employers' automatic enrolment duties.",
+"n": {
+"1": "The Financial Ombudsman Service resolves complaints about financial firms; it is not a regulator of schemes.",
+"2": "The Money and Pensions Service provides free guidance (MoneyHelper and Pension Wise); it does not regulate schemes.",
+"0": "The PPF pays compensation when an eligible DB scheme's employer fails; it does not regulate schemes."
+}
+},
+{
+"i": "672a0346f398",
+"t": "Pensions Planning Context",
+"m": 0,
+"q": "Tom first paid National Insurance in 2017 and has no NI record before April 2016. In 2026/27, how many qualifying years will he need for the FULL new State Pension?",
+"o": [
+"30",
+"10",
+"44",
+"35"
+],
+"a": [
+3
+],
+"w": "For someone whose NI record starts after April 2016, 35 qualifying years give the full new State Pension. At least 10 years are needed to receive anything, and 10 to 34 years give a pro-rata amount.",
+"n": {
+"1": "10 years is the minimum to receive any new State Pension, not the number for the full rate.",
+"0": "30 years was the full basic State Pension requirement for those reaching SPA between 2010 and 2016.",
+"2": "44 years was the old basic State Pension requirement for men reaching SPA before April 2010."
+}
+},
+{
+"i": "195068a46fcb",
+"t": "HMRC Pensions Tax Regime",
+"m": 0,
+"q": "Grace, a basic-rate taxpayer, pays £200 a month net into a personal pension that operates relief at source. What gross amount is credited to her plan each month in 2026/27?",
+"o": [
+"£280",
+"£200",
+"£250",
+"£240"
+],
+"a": [
+2
+],
+"w": "Under relief at source the member pays net of basic rate tax and the provider reclaims 20% from HMRC. Gross = net / 0.8 = £200 / 0.8 = £250, so £50 is added.",
+"n": {
+"1": "£200 ignores the basic rate relief the provider reclaims and adds to the plan.",
+"3": "£240 adds 20% of the NET payment; relief is 20% of the gross, so divide the net by 0.8.",
+"0": "£280 adds 40%; higher-rate relief is never added to the plan, it is claimed through self-assessment."
+}
+},
+{
+"i": "7be178635d5d",
+"t": "Pensions Planning Context",
+"m": 0,
+"q": "An adviser warns a client that choosing flexi-access drawdown rather than an annuity leaves one particular risk with him: that he lives longer than expected and runs his fund down to nothing. What is this risk called?",
+"o": [
+"Investment risk",
+"Mortality risk",
+"Inflation risk",
+"Longevity risk"
+],
+"a": [
+3
+],
+"w": "Longevity risk is the risk of living longer than expected and exhausting savings. Lifetime annuities, DB pensions and the State Pension transfer it away from the individual; drawdown leaves it with the member.",
+"n": {
+"2": "Inflation risk is the erosion of a fixed income by rising prices, a separate retirement risk.",
+"0": "Investment (market) risk is the risk of poor returns on the fund, not of living too long.",
+"1": "Mortality risk is the risk of dying earlier than expected, usually met by life cover or death benefits."
+}
+},
+{
+"i": "e52e8f16ddc7",
+"t": "Defined Contribution Schemes",
+"m": 0,
+"q": "Before Owen takes any benefits, the funds in his money purchase scheme fall sharply in a market downturn. In a DC scheme, who bears that investment loss?",
+"o": [
+"The Pension Protection Fund",
+"The scheme trustees",
+"The member",
+"The sponsoring employer"
+],
+"a": [
+2
+],
+"w": "A DC pot is simply contributions plus investment returns less charges, with no promised benefit, so a fall in markets reduces the member's own pot. The member therefore bears the investment risk.",
+"n": {
+"0": "The PPF covers eligible DB schemes only and offers no protection against poor DC investment returns.",
+"1": "Trustees choose the fund range and default fund but do not guarantee returns; a fall reduces the member's pot, not theirs.",
+"3": "The employer bears investment risk in a DB scheme; in DC its commitment ends with the agreed contribution."
+}
+}
+],
+"2": [
+{
+"i": "913b35947576",
+"t": "Pensions Planning Context",
+"m": 0,
+"q": "A firm advises a client to set up a personal pension and later a SIPP. Which body regulates both of those contract-based products and the advice the firm gives on them?",
+"o": [
+"The Pensions Regulator",
+"The Financial Conduct Authority",
+"The Money and Pensions Service",
+"The Pension Protection Fund"
+],
+"a": [
+1
+],
+"w": "The FCA regulates contract-based pension products (personal pensions, GPPs, stakeholder and SIPPs) and the firms that advise on them. TPR regulates work-based, mainly trust-based, schemes.",
+"n": {
+"2": "MaPS delivers free guidance through MoneyHelper and Pension Wise; it does not regulate products or advice.",
+"3": "The PPF pays compensation for underfunded DB schemes of insolvent employers; it is not a regulator.",
+"0": "TPR regulates occupational (trust-based) schemes and AE duties, not personal pension contracts and the advice on them."
+}
+},
+{
+"i": "cd7d8e23563d",
+"t": "HMRC Pensions Tax Regime",
+"m": 0,
+"q": "A client asks what tax benefit his pension fund itself enjoys while the money stays invested. Which statement is CORRECT for 2026/27?",
+"o": [
+"Contributions of any size receive full income tax relief",
+"All benefits paid at retirement are free of income tax",
+"Fund growth is free of income tax and capital gains tax",
+"Contributions can be withdrawn tax-free at any age"
+],
+"a": [
+2
+],
+"w": "Within a registered scheme, income and gains on the invested fund are free of income tax and CGT. That tax-free roll-up sits alongside relief on contributions and a tax-free lump sum within allowances.",
+"n": {
+"1": "Only the PCLS (within the lump sum allowance) is tax-free; pension income is taxed as non-savings income under PAYE.",
+"3": "Benefits cannot normally be taken before normal minimum pension age, and anything beyond the tax-free lump sum is taxable.",
+"0": "Relief on personal contributions is capped at the higher of 100% of relevant UK earnings and £3,600 gross, and the annual allowance charge claws back relief on excess saving."
+}
+},
+{
+"i": "2c38c48ea9de",
+"t": "Pensions Planning Context",
+"m": 0,
+"q": "A client asks what the Government actually does in UK pension provision. Which of the following are genuine Government roles?\n1. Providing the State Pension and Pension Credit.\n2. Setting the tax framework for registered schemes.\n3. Guaranteeing investment returns in DC schemes.\n4. Funding free guidance through the Money and Pensions Service.",
+"o": [
+"2, 3 and 4 only",
+"1 and 4 only",
+"1, 2 and 3 only",
+"1, 2 and 4 only"
+],
+"a": [
+3
+],
+"w": "The Government provides State benefits (State Pension, Pension Credit), sets the tax framework (relief, tax-free growth, tax-free lump sum) and funds free guidance through MaPS. It does not guarantee DC returns; the member bears that risk, so statement 3 is wrong.",
+"n": {
+"1": "This omits statement 2; setting the tax framework for registered schemes is a key Government role.",
+"2": "Statement 3 is wrong (DC members bear investment risk), and this omits statement 4.",
+"0": "Statement 3 is wrong, and this omits statement 1, the State Pension and Pension Credit."
+}
+},
+{
+"i": "af334664de9f",
+"t": "Defined Contribution Schemes",
+"m": 0,
+"q": "A client holds an old personal pension taken out in the late 1980s and is thinking of transferring it to a modern provider with lower charges. Which valuable feature might he LOSE by transferring?",
+"o": [
+"Their State Pension entitlement",
+"A guaranteed annuity rate",
+"Their annual allowance for the year",
+"Their right to take any tax-free cash"
+],
+"a": [
+1
+],
+"w": "Older personal pensions and retirement annuity contracts often carry guaranteed annuity rates well above today's market rates. A GAR is normally lost on transfer, so it must be valued before any switch.",
+"n": {
+"2": "A transfer between registered schemes is not a contribution, so it does not use or remove the annual allowance.",
+"3": "The new plan still offers a PCLS, normally 25% within the lump sum allowance; only PROTECTED tax-free cash above 25% is usually lost on transfer.",
+"0": "State Pension entitlement depends on the NI record; transferring a private pension has no effect on it."
+}
+},
+{
+"i": "49902d531d9b",
+"t": "State Pension Schemes",
+"m": 0,
+"q": "A client's older contracting-out records refer to an additional State Pension scheme that ran from 1978 until it was replaced in 2002. Which scheme was that?",
+"o": [
+"State Second Pension",
+"SERPS",
+"New State Pension",
+"Graduated Retirement Benefit"
+],
+"a": [
+1
+],
+"w": "SERPS (the State Earnings Related Pension Scheme) ran from 1978 to 2002, when the State Second Pension (S2P) replaced it.",
+"n": {
+"3": "Graduated Retirement Benefit was earned on graduated contributions between 1961 and 1975.",
+"2": "The new State Pension started on 6 April 2016 and replaced both basic and additional State Pension.",
+"0": "The State Second Pension replaced SERPS in 2002 and ran until April 2016; it is the successor, not the 1978 scheme."
+}
+},
+{
+"i": "e08fd8e1ee5d",
+"t": "HMRC Pensions Tax Regime",
+"m": 0,
+"q": "A client asks which tax advantages a registered pension scheme gives him in 2026/27. Which combination is correct?\n1. Income tax relief on member contributions within limits.\n2. Freedom from CGT on gains made by the fund.\n3. A tax-free pension commencement lump sum within his allowance.\n4. Exemption from income tax on scheme pension payments.",
+"o": [
+"1 and 2 only",
+"2, 3 and 4 only",
+"1, 3 and 4 only",
+"1, 2 and 3 only"
+],
+"a": [
+3
+],
+"w": "Statements 1, 2 and 3 are all genuine advantages. Statement 4 is wrong: scheme pensions and other pension income are taxed as non-savings income under PAYE.",
+"n": {
+"0": "This omits statement 3, the tax-free PCLS within the lump sum allowance.",
+"2": "This includes statement 4 (wrong, pension income is taxable) and omits statement 2, the CGT-free fund growth.",
+"1": "This includes statement 4 (wrong) and omits statement 1, relief on contributions."
+}
+},
+{
+"i": "cf01b0de5e26",
+"t": "HMRC Pensions Tax Regime",
+"m": 0,
+"q": "An adviser explains that the single tax regime for registered pension schemes took effect on 'A-Day', 6 April 2006. Which piece of legislation introduced that regime?",
+"o": [
+"Finance Act 2004",
+"Pensions Act 2004",
+"Finance Act 2024",
+"Pension Schemes Act 1993"
+],
+"a": [
+0
+],
+"w": "The Finance Act 2004 created the single tax regime for registered pension schemes, in force from A-Day. It sets out authorised payments, tax relief, allowances and the related charges.",
+"n": {
+"2": "The Finance Act 2024 abolished the lifetime allowance from 6 April 2024 and introduced the LSA and LSDBA; it amended the regime rather than creating it.",
+"3": "The Pension Schemes Act 1993 consolidated private pensions law such as preservation and transfer rights, not the tax regime.",
+"1": "The Pensions Act 2004 created The Pensions Regulator and the PPF; it is regulatory law, not the tax regime."
+}
+},
+{
+"i": "22128b3465c2",
+"t": "Retirement Planning Aims & Investment",
+"m": 0,
+"q": "Nadia's DC default option automatically and gradually switches her fund out of equities into bonds and cash over the years just before her chosen retirement date. What does this lifestyling strategy involve?",
+"o": [
+"Gradually moving into lower-risk assets before retirement",
+"Raising contributions automatically each year",
+"Moving into equities in the years before retirement",
+"Switching all funds to cash on joining the scheme"
+],
+"a": [
+0
+],
+"w": "Lifestyling automatically and gradually shifts the fund from growth assets into lower-risk assets over the final years before the selected retirement date, reducing the risk of a fall just before benefits are taken.",
+"n": {
+"2": "This is the reverse of lifestyling, which cuts equity exposure as retirement approaches, not raises it.",
+"1": "Automatic contribution increases are a separate feature, not lifestyling.",
+"3": "Holding cash from outset would give poor long-term growth; lifestyling keeps growth assets in the early years."
+}
+},
+{
+"i": "c19cc3ddbfa1",
+"t": "Retirement Planning Aims & Investment",
+"m": 0,
+"q": "Owen's adviser splits his expected retirement spending into essential costs (housing, food, utilities) and discretionary costs (holidays, hobbies). What is the MAIN planning benefit of drawing this distinction?",
+"o": [
+"Discretionary costs qualify for extra tax relief",
+"The income target no longer needs inflation-proofing",
+"Essential costs can be matched with secure income",
+"It removes the need to get a State Pension forecast"
+],
+"a": [
+2
+],
+"w": "Separating must-have spending from flexible spending lets the adviser cover essentials with secure income (State Pension, DB pension, annuity) and fund discretionary spending from flexible sources such as drawdown, which can be cut back if markets fall.",
+"n": {
+"0": "There is no tax relief linked to how spending is classified; relief depends on contributions, not spending.",
+"3": "A State Pension forecast is still needed; it is usually the foundation of the secure income that covers essentials.",
+"1": "Both essential and discretionary costs rise with inflation, so the target still needs inflation-proofing."
+}
+},
+{
+"i": "32573ee913cc",
+"t": "Pensions Planning Context",
+"m": 0,
+"q": "An employer sets up a trust-based occupational scheme for its workforce. Which body is responsible for regulating that scheme?",
+"o": [
+"The Pension Protection Fund",
+"The Financial Conduct Authority",
+"The Pensions Regulator",
+"The Money and Pensions Service"
+],
+"a": [
+2
+],
+"w": "The Pensions Regulator regulates work-based schemes, including trust-based occupational schemes and employers' automatic enrolment duties. The FCA regulates contract-based pensions and advice.",
+"n": {
+"1": "The FCA regulates contract-based pensions (personal pensions, GPPs, SIPPs) and advice firms, not trust-based schemes.",
+"3": "MaPS funds and delivers free money and pensions guidance; it does not regulate schemes.",
+"0": "The PPF is a safety net paying compensation when an insolvent employer's DB scheme is underfunded; it is not the regulator."
+}
+},
+{
+"i": "aeaca70fb3b1",
+"t": "Defined Benefit Schemes",
+"m": 0,
+"q": "A trust-based occupational scheme is assembling its trustee board (or the directors of its corporate trustee). What is the minimum proportion that must normally be member-nominated?",
+"o": [
+"One-half",
+"One-third",
+"Two-thirds",
+"One-quarter"
+],
+"a": [
+1
+],
+"w": "The Pensions Act 2004 requires at least one-third of the trustees, or of the trustee company's directors, to be member-nominated.",
+"n": {
+"0": "One-half was discussed in the past but never brought in; the statutory minimum is one-third.",
+"3": "One-quarter is below the statutory minimum of one-third.",
+"2": "Two-thirds is well above the statutory minimum of one-third."
+}
+},
+{
+"i": "b08ae033573c",
+"t": "Defined Contribution Schemes",
+"m": 0,
+"q": "Which TWO of the following risks fall on a member of an occupational DC scheme before benefits are taken?\n1. Investment returns are lower than expected.\n2. Inflation erodes the real value of the pot.\n3. The employer must pay deficit repair contributions.\n4. The scheme cannot pay the promised pension if the employer fails.",
+"o": [
+"1 and 2 only",
+"3 and 4 only",
+"1 and 3 only",
+"2 and 4 only"
+],
+"a": [
+0
+],
+"w": "In DC the pot depends on contributions, returns and charges, so poor returns (1) and inflation reducing buying power (2) both fall on the member. Statements 3 and 4 are DB risks: there is no promised pension or funding deficit in DC.",
+"n": {
+"2": "Statement 3 is wrong; deficit repair contributions belong to DB funding, as a DC scheme has no funding target.",
+"3": "Statement 4 is wrong; a DC scheme promises no set pension, so employer failure cannot leave a promised pension unpaid.",
+"1": "Both 3 and 4 describe DB risks that fall on the employer, not on a DC member."
+}
+},
+{
+"i": "72ab2b754b96",
+"t": "Defined Benefit Schemes",
+"m": 0,
+"q": "An employer has just closed its private sector DB scheme to future accrual and moved staff to a DC arrangement. What is the main reason so many employers have taken this step?",
+"o": [
+"HMRC removed tax relief on DB contributions",
+"Rising, volatile funding cost for the employer",
+"DB schemes cannot be used for automatic enrolment",
+"A legal ban on new DB schemes from April 2016"
+],
+"a": [
+1
+],
+"w": "Because the employer bears investment, longevity and inflation risk, the cost of DB provision has risen and become unpredictable (longer lives, lower bond yields, more regulation), prompting most private sector employers to close DB and move to DC.",
+"n": {
+"3": "There is no legal ban on new DB schemes; April 2016 was the end of contracting out, not of DB provision.",
+"2": "A DB scheme can be a qualifying scheme for automatic enrolment if it meets the quality test.",
+"0": "DB contributions still receive tax relief within the normal rules, subject to the annual allowance."
+}
+},
+{
+"i": "6b40da0971e2",
+"t": "Retirement Planning Aims & Investment",
+"m": 0,
+"q": "A client wants to hold an asset directly inside his SIPP without triggering an unauthorised payment charge. Which of the following can the SIPP normally hold safely?",
+"o": [
+"A case of fine wine",
+"Commercial property",
+"A classic car",
+"A buy-to-let flat"
+],
+"a": [
+1
+],
+"w": "SIPPs can hold a wide range of investments, including commercial property, shares, funds, gilts and cash. Residential property and tangible moveable property (art, wine, cars) are taxable property and trigger unauthorised payment charges.",
+"n": {
+"3": "A buy-to-let flat is residential property, which is taxable property in a member-directed scheme and triggers charges.",
+"0": "Wine is tangible moveable property, which triggers tax charges.",
+"2": "A classic car is tangible moveable property, which triggers tax charges."
+}
+},
+{
+"i": "541b16f1fa53",
+"t": "Defined Contribution Schemes",
+"m": 0,
+"q": "A client compares a DC workplace scheme with a colleague's DB scheme. Which statement about his DC provision is CORRECT?",
+"o": [
+"Benefits are protected by the PPF if the employer becomes insolvent",
+"The final benefit depends on contributions, returns and charges",
+"The employer must make up any shortfall in investment returns",
+"The pension is calculated from salary and years of service"
+],
+"a": [
+1
+],
+"w": "A DC pot is built from contributions plus investment returns less charges; the benefit it ultimately buys depends on the pot's size and, if an annuity is bought, on annuity rates at the time.",
+"n": {
+"0": "The PPF protects eligible DB schemes only; DC assets are ring-fenced, so they are not lost if the employer fails.",
+"2": "A DC employer's commitment ends with the agreed contribution; it does not guarantee investment returns.",
+"3": "Salary and service determine benefits in a DB scheme, not in DC."
+}
+},
+{
+"i": "f544977e3429",
+"t": "State Pension Schemes",
+"m": 0,
+"q": "A client reaching State Pension age in 2026/27 qualifies for the full new State Pension. How much is that worth per week in 2026/27?",
+"o": [
+"£184.90 a week",
+"£238.00 a week",
+"£241.30 a week",
+"£230.25 a week"
+],
+"a": [
+2
+],
+"w": "The full new State Pension rose under the triple lock to £241.30 a week from 6 April 2026, which is £12,547.60 a year.",
+"n": {
+"0": "£184.90 is the 2026/27 full basic State Pension under the old rules, not the new State Pension.",
+"3": "£230.25 was the full new State Pension in 2025/26, before the April 2026 increase.",
+"1": "£238.00 is the Pension Credit standard minimum guarantee for a single person in 2026/27."
+}
+},
+{
+"i": "d3b1ac5f8078",
+"t": "State Pension Schemes",
+"m": 0,
+"q": "A client born on 10 April 1961 asks what State Pension age applies to her under the Pensions Act 2014. What is it?",
+"o": [
+"68",
+"65",
+"66",
+"67"
+],
+"a": [
+3
+],
+"w": "The Pensions Act 2014 raises State Pension age from 66 to 67 between 2026 and 2028. Anyone born on or after 6 March 1961, including this client, reaches SPA at 67.",
+"n": {
+"1": "65 was the old male SPA and applies to no one born in 1961.",
+"2": "66 applies to people born before 6 April 1960; those born 6 April 1960 to 5 March 1961 get 66 plus some months.",
+"0": "68 applies, under the Pensions Act 2007 timetable, to people born on or after 6 April 1978."
+}
+},
+{
+"i": "2baefda959ca",
+"t": "State Pension Schemes",
+"m": 0,
+"q": "A client has only a few years of National Insurance contributions and wants to know the least she needs to receive any new State Pension at all. What is the minimum number of qualifying years?",
+"o": [
+"10 years",
+"5 years",
+"35 years",
+"30 years"
+],
+"a": [
+0
+],
+"w": "Under the new State Pension rules at least 10 qualifying years are needed to receive anything; below 10 years nothing is paid.",
+"n": {
+"1": "5 qualifying years is below the threshold, so no new State Pension would be paid.",
+"3": "30 qualifying years was the full basic State Pension requirement for those reaching SPA from 2010 to 2016.",
+"2": "35 qualifying years is normally needed for the FULL new State Pension, not the minimum to receive some."
+}
+},
+{
+"i": "952d6be2a544",
+"t": "Retirement Planning Aims & Investment",
+"m": 0,
+"q": "An adviser is quantifying a client's retirement aims. Which of the following should normally be established as part of that exercise?\n1. The desired retirement age.\n2. A State Pension forecast.\n3. Capital needs such as debt repayment or planned gifts.\n4. A guaranteed growth rate for the client's pension funds.",
+"o": [
+"1 and 2 only",
+"1, 3 and 4 only",
+"2, 3 and 4 only",
+"1, 2 and 3 only"
+],
+"a": [
+3
+],
+"w": "Quantifying aims covers the desired retirement age, the target income, existing provision (including a State Pension forecast) and capital needs. Investment growth is an assumption, never a guarantee, so statement 4 is wrong.",
+"n": {
+"0": "This omits statement 3; capital needs such as clearing debt or gifting must be quantified too.",
+"1": "This includes statement 4 (wrong, growth cannot be guaranteed) and omits the State Pension forecast.",
+"2": "This includes statement 4 (wrong) and omits the desired retirement age."
+}
+},
+{
+"i": "8af5295eb3aa",
+"t": "Defined Benefit Schemes",
+"m": 0,
+"q": "The assets of a final salary scheme underperform the actuary's assumptions, leaving a funding gap. Who must meet the extra cost so that members' promised pensions are still paid in full?",
+"o": [
+"The Pension Protection Fund",
+"The individual member",
+"The investment manager",
+"The sponsoring employer"
+],
+"a": [
+3
+],
+"w": "A DB scheme promises a pension set by service and pay, so if investments underperform the sponsoring employer must pay more to meet the promise. The employer therefore bears the investment (and longevity and inflation) risk.",
+"n": {
+"1": "A member bears investment risk in a DC scheme, not a DB scheme, where the pension is set by formula.",
+"2": "The investment manager runs the assets but does not guarantee returns or meet a shortfall.",
+"0": "The PPF only pays compensation if the employer becomes insolvent and the scheme is underfunded; it does not meet day-to-day funding gaps."
+}
+},
+{
+"i": "0577d702297a",
+"t": "Drawing Pension Benefits",
+"m": 0,
+"q": "A retired client receives both an occupational pension and the State Pension. How is income tax normally collected on his State Pension in 2026/27?",
+"o": [
+"It is paid net, with a 20% flat rate taken by the Pension Service",
+"It is paid net of basic rate tax deducted at source by DWP",
+"It is paid gross; tax is collected via PAYE on other income",
+"It is paid gross and is exempt from income tax in all cases"
+],
+"a": [
+2
+],
+"w": "The State Pension is taxable but paid gross. HMRC usually collects the tax by adjusting the PAYE code on other income, such as the occupational pension, or by simple assessment where there is no PAYE source.",
+"n": {
+"3": "The State Pension is taxable income; it uses up part of the personal allowance rather than being exempt.",
+"1": "DWP does not deduct tax; the State Pension is always paid gross.",
+"0": "No flat rate is taken at source by the Pension Service; tax is collected through PAYE on other income or by simple assessment."
+}
+},
+{
+"i": "4ed122ef78c2",
+"t": "Defined Benefit Schemes",
+"m": 0,
+"q": "A member leaves a DB occupational scheme. What is the minimum qualifying service after which the scheme must give her preserved (deferred) benefits rather than only a refund of her own contributions?",
+"o": [
+"2 years",
+"3 months",
+"30 days",
+"1 year"
+],
+"a": [
+0
+],
+"w": "Under the preservation rules a DB member with 2 or more years' qualifying service must be given preserved benefits. With less than 2 years the scheme may instead pay a refund of the member's own contributions.",
+"n": {
+"3": "1 year is too short; the DB preservation test is 2 years' qualifying service.",
+"1": "3 months is not the DB threshold.",
+"2": "30 days is the vesting period for occupational DC schemes since 1 October 2015, not the DB preservation threshold."
+}
+},
+{
+"i": "ae1aaf2e4ab2",
+"t": "Drawing Pension Benefits",
+"m": 0,
+"q": "Joan reaches State Pension age next month and assumes her State Pension will simply start being paid. Which statement about how it actually begins is CORRECT?",
+"o": [
+"She must claim it; a late claim can be backdated up to 12 months",
+"She must claim it, and a late claim cannot be backdated at all",
+"It starts automatically on her State Pension age with no claim",
+"She must claim it before her State Pension age or lose it entirely"
+],
+"a": [
+0
+],
+"w": "The State Pension is not paid automatically: it must be claimed. A late claim can be backdated by up to 12 months; if Joan never claims, her State Pension is simply treated as deferred.",
+"n": {
+"2": "There is no automatic payment; until Joan claims, her pension is deferred.",
+"3": "Entitlement is not lost by claiming late; an unclaimed pension is deferred and claims can be backdated up to 12 months.",
+"1": "A late claim can be backdated up to 12 months, so it is wrong to say no backdating is possible."
+}
+},
+{
+"i": "aba426e4f6db",
+"t": "Pensions Law & Regulation",
+"m": 0,
+"q": "TPR is exercising its DB funding functions in a case where the sponsoring employer is a growing business. Alongside protecting members' benefits, which objective must TPR weigh in the balance?",
+"o": [
+"Keeping the PPF levy at zero for every conventional DB scheme",
+"Making sure every scheme reaches buyout funding within 10 years",
+"Maximising the long-term investment return on scheme assets",
+"Minimising adverse impact on the employer's sustainable growth"
+],
+"a": [
+3
+],
+"w": "For DB funding, TPR has a statutory objective to minimise any adverse impact on the sustainable growth of the employer, so it must balance members' security against the sponsor's ability to invest and grow.",
+"n": {
+"0": "The PPF levy is set by the PPF board, not by a TPR statutory objective.",
+"1": "There is no statutory requirement for all schemes to reach buyout funding within a fixed 10-year period.",
+"2": "TPR has no objective to maximise investment returns; investment decisions belong to the trustees."
+}
+},
+{
+"i": "7a850086e04f",
+"t": "Pensions Planning Context",
+"m": 0,
+"q": "An adviser is explaining what the Government does, and does not do, in UK pension provision. Which statement is CORRECT?",
+"o": [
+"It pays the employer contributions for low earners",
+"It guarantees the value of every personal pension fund",
+"It compels workplace saving through automatic enrolment",
+"It sets the investment strategy of occupational schemes"
+],
+"a": [
+2
+],
+"w": "Through the Pensions Act 2008 the Government requires employers to automatically enrol eligible jobholders into a qualifying scheme (staging began in 2012). Its other roles include the State Pension, the tax framework, regulation, guidance and safety nets.",
+"n": {
+"1": "DC fund values depend on investment returns; the Government gives no guarantee (the FSCS only protects against firm failure).",
+"0": "Employers pay the employer contribution under automatic enrolment; the Government adds tax relief, not the employer's share.",
+"3": "Trustees set an occupational scheme's investment strategy in a Statement of Investment Principles, not the Government."
+}
+},
+{
+"i": "6b41d7695ad5",
+"t": "State Pension Schemes",
+"m": 0,
+"q": "A single pensioner on a low income asks how much weekly income the guarantee credit element of Pension Credit will top him up to in 2026/27. What is the standard minimum guarantee for a single person?",
+"o": [
+"£363.25 a week",
+"£208.07 a week",
+"£238.00 a week",
+"£241.30 a week"
+],
+"a": [
+2
+],
+"w": "Guarantee credit tops weekly income up to the standard minimum guarantee, which in 2026/27 is £238.00 a week for a single person (£363.25 for a couple).",
+"n": {
+"1": "£208.07 is the savings credit threshold for a single person, not the minimum guarantee.",
+"3": "£241.30 is the full new State Pension, not the Pension Credit minimum guarantee.",
+"0": "£363.25 is the standard minimum guarantee for a couple, not a single person."
+}
+},
+{
+"i": "9eac954e0f6d",
+"t": "Drawing Pension Benefits",
+"m": 0,
+"q": "In 2026/27 Ravi, 62, designates £100,000 of his uncrystallised personal pension into flexi-access drawdown and takes the maximum tax-free cash. His lump sum allowance is fully available. What is the position immediately afterwards?",
+"o": [
+"£33,333 tax-free cash paid and £66,667 left invested in drawdown",
+"£25,000 tax-free cash paid and £75,000 paid out as taxable income",
+"£100,000 left invested, with tax-free cash only payable at age 75",
+"£25,000 tax-free cash paid and £75,000 left invested in drawdown"
+],
+"a": [
+3
+],
+"w": "On designation to flexi-access drawdown, up to 25% of the amount designated can be paid as a PCLS (within the lump sum allowance). So £25,000 is paid tax-free and £75,000 stays invested, from which taxable income can be drawn later.",
+"n": {
+"2": "Tax-free cash is paid in connection with the designation, not deferred; it must normally be taken before age 75, not at 75.",
+"1": "The remaining £75,000 stays invested; income is only paid if and when Ravi chooses to withdraw it.",
+"0": "The PCLS is 25% of the amount designated (£25,000), not one-third of it."
+}
+},
+{
+"i": "7d1e90e34cfc",
+"t": "HMRC Pensions Tax Regime",
+"m": 0,
+"q": "Leo, 40, has no earnings at all this tax year but wants to pay into a personal pension. In 2026/27, what is the maximum gross personal contribution on which he can receive tax relief?",
+"o": [
+"£10,000",
+"£2,880",
+"£60,000",
+"£3,600"
+],
+"a": [
+3
+],
+"w": "Personal contributions get relief up to the higher of 100% of relevant UK earnings and £3,600 gross. With no earnings, Leo's limit is £3,600 gross, which he pays as £2,880 net under relief at source.",
+"n": {
+"1": "£2,880 is the NET payment that grosses up to £3,600 once 20% relief is added; it is not the gross limit.",
+"0": "£10,000 is the money purchase annual allowance, which applies only after flexible access, not a relief limit.",
+"2": "£60,000 is the standard annual allowance; the relief limit for a personal contribution depends on earnings, not the AA."
+}
+}
+]
+}
